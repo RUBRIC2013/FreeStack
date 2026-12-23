@@ -528,30 +528,22 @@ export function DecisionHubSticker({
     case 'compare':
       return (
         <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
-          <rect
-            x="10"
-            y="13"
-            width="19"
-            height="38"
-            rx="5.5"
-            fill="#ffffff"
+          <circle cx="32" cy="32" r="24.5" fill="#ffffff" />
+          <path d="M49.3 14.7A24.5 24.5 0 0 1 14.7 49.3Z" fill="#ffe359" />
+          <circle cx="32" cy="32" r="24.5" stroke="#101014" strokeWidth="3.8" />
+          <path
+            d="M16.5 24L22.5 40.5L28.5 24"
             stroke="#101014"
-            strokeWidth="3.5"
+            strokeWidth="4.4"
+            strokeLinecap="round"
+            strokeLinejoin="round"
           />
-          <rect x="15" y="20" width="9" height="4" rx="2" fill="#101014" />
-          <path d="M15.5 31H23.5M15.5 39H21.5" stroke="#101014" strokeWidth="3.2" strokeLinecap="round" />
-          <rect
-            x="35"
-            y="13"
-            width="19"
-            height="38"
-            rx="5.5"
-            fill="#ffffff"
+          <path
+            d="M46.2 26.6C45.7 24.4 43.6 23.2 40.9 23.2C37.6 23.2 35.3 24.8 35.3 27.3C35.3 29.8 37.5 30.8 40.9 31.7C44.3 32.6 46.7 33.7 46.7 36.6C46.7 39.4 44.1 40.9 40.6 40.9C37.6 40.9 35.4 39.6 34.8 37.1"
             stroke="#101014"
-            strokeWidth="3.5"
+            strokeWidth="4.4"
+            strokeLinecap="round"
           />
-          <rect x="40" y="20" width="9" height="4" rx="2" fill="#101014" />
-          <path d="M40.5 31H48.5M40.5 39H46.5" stroke="#101014" strokeWidth="3.2" strokeLinecap="round" />
         </svg>
       );
     case 'stacks':
