@@ -373,18 +373,18 @@ export function HomePage({ onNavigate }: HomePageProps) {
             {HOME_DECISION_HUBS.map((hub) => (
                 <article
                   key={hub.href}
-                  className="group bg-paper rounded-[16px] sm:rounded-[20px] border border-midnight-mouth/10 hover:border-midnight-mouth/25 p-4 sm:p-5 flex flex-col justify-between h-full gap-4 spring-card"
+                  className="bg-paper rounded-[16px] sm:rounded-[20px] border border-midnight-mouth/10 hover:border-midnight-mouth/25 p-4 sm:p-5 flex flex-col justify-between h-full gap-4 spring-card"
                 >
                   <div className="flex flex-col gap-2.5">
                     <div className="flex items-start justify-between gap-2">
                       <div className="flex items-start gap-2.5 sm:gap-3 min-w-0">
                         <span
-                          className={`${hub.iconBg} w-10 h-10 sm:w-12 sm:h-12 rounded-[11px] sm:rounded-[14px] inline-flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:-rotate-3 group-hover:scale-105`}
+                          className={`${hub.iconBg} w-10 h-10 sm:w-11 sm:h-11 rounded-[11px] sm:rounded-[12px] border border-midnight-mouth/12 inline-flex items-center justify-center shrink-0`}
                           aria-hidden="true"
                         >
                           <DecisionHubSticker
                             hubKey={hub.iconKey}
-                            className="w-7 h-7 sm:w-8 sm:h-8"
+                            className="w-6 h-6 sm:w-7 sm:h-7"
                           />
                         </span>
                         <div className="min-w-0 flex flex-col gap-0.5">

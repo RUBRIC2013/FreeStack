@@ -500,7 +500,7 @@ export type DecisionHubKey = 'alternatives' | 'compare' | 'stacks';
 
 export function DecisionHubSticker({
   hubKey,
-  className = 'w-7 h-7 sm:w-8 sm:h-8',
+  className = 'w-6 h-6 sm:w-7 sm:h-7',
 }: {
   hubKey: DecisionHubKey;
   className?: string;
@@ -509,36 +509,75 @@ export function DecisionHubSticker({
     case 'alternatives':
       return (
         <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
-          <rect x="8" y="8" width="48" height="48" rx="15" fill="#ffffff" stroke="#101014" strokeWidth="4" />
-          <path d="M19 25C22 18 30 15 38 18C41 19 43 21 45 24" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
-          <path d="M40 16L45.5 24.5L36 26" fill="#62d962" stroke="#101014" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
-          <path d="M45 39C42 46 34 49 26 46C23 45 21 43 19 40" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
-          <path d="M24 48L18.5 39.5L28 38" fill="#ff8cbc" stroke="#101014" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx="32" cy="32" r="4.5" fill="#ffe359" stroke="#101014" strokeWidth="3" />
+          <path
+            d="M11 15.5H37V10L53 20L37 30V24.5H11Z"
+            fill="#ffffff"
+            stroke="#101014"
+            strokeWidth="3.4"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M53 39.5H27V34L11 44L27 54V48.5H53Z"
+            fill="#ffffff"
+            stroke="#101014"
+            strokeWidth="3.4"
+            strokeLinejoin="round"
+          />
         </svg>
       );
     case 'compare':
       return (
         <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
-          <path d="M32 14V50" stroke="#101014" strokeWidth="4.5" strokeLinecap="round" />
-          <path d="M21 50H43" stroke="#101014" strokeWidth="4.5" strokeLinecap="round" />
-          <path d="M14 23L50 18" stroke="#101014" strokeWidth="4.5" strokeLinecap="round" />
-          <circle cx="17" cy="34" r="10" fill="#59acff" stroke="#101014" strokeWidth="4" />
-          <path d="M17 23V24" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
-          <circle cx="47" cy="29" r="10" fill="#ff8cbc" stroke="#101014" strokeWidth="4" />
-          <path d="M47 18V19" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
-          <circle cx="32" cy="18" r="6" fill="#ffe359" stroke="#101014" strokeWidth="4" />
+          <rect
+            x="10"
+            y="13"
+            width="19"
+            height="38"
+            rx="5.5"
+            fill="#ffffff"
+            stroke="#101014"
+            strokeWidth="3.5"
+          />
+          <rect x="15" y="20" width="9" height="4" rx="2" fill="#101014" />
+          <path d="M15.5 31H23.5M15.5 39H21.5" stroke="#101014" strokeWidth="3.2" strokeLinecap="round" />
+          <rect
+            x="35"
+            y="13"
+            width="19"
+            height="38"
+            rx="5.5"
+            fill="#ffffff"
+            stroke="#101014"
+            strokeWidth="3.5"
+          />
+          <rect x="40" y="20" width="9" height="4" rx="2" fill="#101014" />
+          <path d="M40.5 31H48.5M40.5 39H46.5" stroke="#101014" strokeWidth="3.2" strokeLinecap="round" />
         </svg>
       );
     case 'stacks':
       return (
         <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
-          <rect x="9" y="40" width="46" height="14" rx="7" fill="#62d962" stroke="#101014" strokeWidth="4" />
-          <rect x="13" y="25" width="38" height="14" rx="7" fill="#ff8cbc" stroke="#101014" strokeWidth="4" />
-          <rect x="18" y="10" width="28" height="14" rx="7" fill="#59acff" stroke="#101014" strokeWidth="4" />
-          <circle cx="27" cy="17" r="2.2" fill="#ffffff" />
-          <circle cx="37" cy="17" r="2.2" fill="#ffffff" />
-          <circle cx="47" cy="47" r="2.4" fill="#ffe359" stroke="#101014" strokeWidth="2" />
+          <path
+            d="M12 41L32 52L52 41"
+            stroke="#101014"
+            strokeWidth="4"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M12 32L32 43L52 32"
+            stroke="#101014"
+            strokeWidth="4"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M32 12L52 23L32 34L12 23Z"
+            fill="#ffffff"
+            stroke="#101014"
+            strokeWidth="3.8"
+            strokeLinejoin="round"
+          />
         </svg>
       );
   }
