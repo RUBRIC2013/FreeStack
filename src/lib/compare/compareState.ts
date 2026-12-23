@@ -390,11 +390,7 @@ export function formatCompareMarkdown(
     ['Flags', attrs.map((a) => escapeMdCell(formatFlagsCell(a.flags)))],
     [
       'Verification',
-      attrs.map((a) =>
-        escapeMdCell(
-          `${a.verificationStatus.replace(/_/g, ' ')} (${a.lastVerifiedAt ?? 'date unknown'})`
-        )
-      ),
+      attrs.map((a) => escapeMdCell(a.verificationStatus.replace(/_/g, ' '))),
     ],
     ['Sources', attrs.map((a) => formatLinksCell(a.links))]
   );

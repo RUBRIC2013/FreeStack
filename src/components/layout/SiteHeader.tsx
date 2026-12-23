@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowLeftRight, Bookmark, Home, Layers, Menu, RefreshCw, X } from 'lucide-react';
+import { Bookmark, Home, Menu, X } from 'lucide-react';
 import { FreeStackLogo } from '../illustrations/TocaStickers';
 import { useSavedOffers } from '../../lib/saved/savedOffers';
 import { prefetchRouteWithData } from '../../lib/router/routePrefetch';
@@ -14,9 +14,9 @@ const NAV_ITEMS = [
   { label: 'Home', href: '/' },
   { label: 'Explore', href: '/explore' },
   { label: 'Categories', href: '/categories' },
-  { label: 'AI Models', href: '/category/ai-ml' },
-  { label: 'MCP', href: '/category/mcp' },
-  { label: 'APIs', href: '/category/apis-integrations' },
+  { label: 'Alternatives', href: '/alternatives' },
+  { label: 'Compare', href: '/compare' },
+  { label: 'Stacks', href: '/stacks' },
   { label: 'Learning', href: '/learning' },
   { label: 'Students', href: '/students' },
   { label: 'About', href: '/about' },
@@ -59,11 +59,10 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
           {NAV_ITEMS.map((item) => {
             const isActive =
               currentPath === item.href ||
-              (item.href === '/categories' &&
-                currentPath.startsWith('/category/') &&
-                currentPath !== '/category/ai-ml' &&
-                currentPath !== '/category/mcp' &&
-                currentPath !== '/category/apis-integrations') ||
+              (item.href === '/categories' && currentPath.startsWith('/category/')) ||
+              (item.href === '/alternatives' && currentPath.startsWith('/alternatives/')) ||
+              (item.href === '/compare' && currentPath.startsWith('/compare/')) ||
+              (item.href === '/stacks' && currentPath.startsWith('/stacks/')) ||
               (item.href === '/explore' && currentPath === '/search');
             return (
               <a
@@ -149,6 +148,9 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
               const isActive =
                 currentPath === item.href ||
                 (item.href === '/categories' && currentPath.startsWith('/category/')) ||
+                (item.href === '/alternatives' && currentPath.startsWith('/alternatives/')) ||
+                (item.href === '/compare' && currentPath.startsWith('/compare/')) ||
+                (item.href === '/stacks' && currentPath.startsWith('/stacks/')) ||
                 (item.href === '/explore' && currentPath === '/search');
               return (
                 <a
@@ -166,41 +168,6 @@ export function SiteHeader({ currentPath, onNavigate }: SiteHeaderProps) {
                 </a>
               );
             })}
-            <div className="my-1.5 border-t border-midnight-mouth/10 pt-2">
-              <p className="px-2 pb-1.5 font-[var(--font-mono)] text-[10.5px] font-semibold uppercase tracking-[0.06em] text-midnight-mouth/60">
-                Compare &amp; Stacks
-              </p>
-              <div className="grid grid-cols-3 gap-1.5">
-                {[
-                  { label: 'Alternatives', href: '/alternatives', Icon: RefreshCw },
-                  { label: 'Compare', href: '/compare', Icon: ArrowLeftRight },
-                  { label: '$0 Stacks', href: '/stacks', Icon: Layers },
-                ].map(({ label, href, Icon }) => {
-                  const active = currentPath === href || currentPath.startsWith(`${href}/`);
-                  return (
-                    <a
-                      key={href}
-                      href={href}
-                      aria-current={active ? 'page' : undefined}
-                      onPointerDown={() => prefetchRouteWithData(href)}
-                      onFocus={() => prefetchRouteWithData(href)}
-                      onClick={(e) => {
-                        trackFunnelEvent('hub_click');
-                        handleLinkClick(e, href);
-                      }}
-                      className={`font-[var(--font-wallop)] font-semibold text-[11.5px] px-2 py-2.5 min-h-[54px] flex flex-col items-center justify-center gap-1 rounded-[12px] text-center transition-colors ${
-                        active
-                          ? 'bg-midnight-mouth text-daylight'
-                          : 'bg-paper text-midnight-mouth hover:bg-sunshine-yellow/70'
-                      }`}
-                    >
-                      <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
-                      <span className="leading-tight whitespace-nowrap">{label}</span>
-                    </a>
-                  );
-                })}
-              </div>
-            </div>
             <a
               href="/saved"
               onClick={(e) => handleLinkClick(e, '/saved')}

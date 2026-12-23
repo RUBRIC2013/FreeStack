@@ -1,5 +1,5 @@
 import React, { useCallback, useMemo, useRef, useState } from 'react';
-import { ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-react';
+import { ArrowLeftRight, ArrowRight, ArrowUpRight, ChevronDown, Layers, RefreshCw } from 'lucide-react';
 import type { CategoryColorToken } from '../types/resource';
 import {
   CATEGORIES,
@@ -121,6 +121,8 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
   title: string;
   description: string;
   cta: string;
+  iconKey: 'alternatives' | 'compare' | 'stacks';
+  iconBg: string;
   logos: ReadonlyArray<string>;
   pills: ReadonlyArray<{ label: string; href: string }>;
 }> = [
@@ -128,8 +130,10 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
     href: '/alternatives',
     count: `${ALTERNATIVE_HUBS_COUNT} hubs`,
     title: 'Free Alternatives',
-    description: 'Open-source & free replacements for Claude Code, Cursor, Postman, and Heroku.',
+    description: 'Open-source and free replacements for popular paid developer tools.',
     cta: 'Browse alternatives',
+    iconKey: 'alternatives',
+    iconBg: 'bg-sky-blue/35',
     logos: [
       '/logos/model-claude.svg',
       '/logos/brand-cursor.svg',
@@ -147,8 +151,10 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
     href: '/compare',
     count: `${COMPARISON_HUBS_COUNT} guides`,
     title: 'Free Tier Comparisons',
-    description: 'Side-by-side free quotas, sleep rules, commercial limits, and card checks.',
+    description: 'Side-by-side free limits, usage quotas, and credit card rules.',
     cta: 'Compare free tiers',
+    iconKey: 'compare',
+    iconBg: 'bg-grass-green/40',
     logos: [
       '/logos/supabase.svg',
       '/logos/brand-firebase.svg',
@@ -166,8 +172,10 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
     href: '/stacks',
     count: `${STACK_BLUEPRINTS_COUNT} blueprints`,
     title: '$0 Starter Stacks',
-    description: 'Ready-made zero-cost tech stacks for SaaS MVPs, AI agents, and student apps.',
+    description: 'Ready-made zero-cost tool stacks for building complete projects.',
     cta: 'Explore stacks',
+    iconKey: 'stacks',
+    iconBg: 'bg-sunshine-yellow/70',
     logos: [
       '/logos/cloudflare.svg',
       '/logos/resend.svg',
@@ -345,56 +353,109 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </section>
 
-      {/* 4. High-Intent Decision Hubs (Alternatives, Comparisons & $0 Starter Stacks) */}
+      {/* 4. High-Intent Decision Hubs (Grey Daylight Box + White Inner Cards matching Recently Verified) */}
       <section
         aria-label="Replace paid dev tools for $0"
         className="max-w-[1360px] w-full mx-auto px-3 sm:px-6 lg:px-8"
       >
-        <div className="bg-paper rounded-[16px] sm:rounded-[26px] border border-midnight-mouth/10 p-3.5 sm:p-7 md:p-8 flex flex-col gap-4 sm:gap-5">
-          <div className="flex flex-col gap-1 sm:gap-1.5 max-w-2xl">
-            <p className="font-[var(--font-mono)] text-[11px] font-bold uppercase tracking-[0.06em] text-midnight-mouth/65">
-              REPLACE PAID TOOLS FOR $0
-            </p>
-            <h2 className="font-[var(--font-wallop)] font-extrabold text-[19px] sm:text-[28px] lg:text-[32px] leading-[1.1] tracking-[-0.03em] text-midnight-mouth">
+        <div className="bg-daylight rounded-[16px] sm:rounded-[26px] p-3 sm:p-8 md:p-10 flex flex-col gap-4 sm:gap-6">
+          <div className="text-center max-w-2xl mx-auto">
+            <h2 className="font-[var(--font-wallop)] font-extrabold text-[19px] sm:text-[32px] lg:text-[38px] leading-[1.08] tracking-[-0.03em] text-midnight-mouth">
               Replace paid dev tools for $0
             </h2>
-            <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[14.5px] leading-[1.45] text-ink/80">
-              Free alternatives, free-tier comparisons, and $0 tech stacks — verified against official docs with card rules upfront.
+            <p className="font-[var(--font-inter)] text-[11.5px] sm:text-[13.5px] leading-[1.4] text-ink/75 mt-1 sm:mt-2">
+              Free alternatives, free-tier comparisons, and $0 tech stacks — verified against official docs.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-            {HOME_DECISION_HUBS.map((hub) => (
-              <article
-                key={hub.href}
-                className="bg-daylight rounded-[16px] sm:rounded-[20px] border border-midnight-mouth/10 hover:border-midnight-mouth/25 p-4 sm:p-5 flex flex-col justify-between h-full gap-4 spring-card"
-              >
-                <div className="flex flex-col gap-2.5">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-[var(--font-mono)] text-[11px] sm:text-[11.5px] font-semibold uppercase tracking-[0.04em] text-midnight-mouth/70 tabular-nums">
-                      {hub.count}
-                    </span>
-                    <div className="flex items-center -space-x-1.5" aria-hidden="true">
-                      {hub.logos.map((logoSrc) => (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 sm:gap-4">
+            {HOME_DECISION_HUBS.map((hub) => {
+              const HubIcon =
+                hub.iconKey === 'alternatives'
+                  ? RefreshCw
+                  : hub.iconKey === 'compare'
+                    ? ArrowLeftRight
+                    : Layers;
+              return (
+                <article
+                  key={hub.href}
+                  className="bg-paper rounded-[16px] sm:rounded-[20px] border border-midnight-mouth/10 hover:border-midnight-mouth/25 p-4 sm:p-5 flex flex-col justify-between h-full gap-4 spring-card"
+                >
+                  <div className="flex flex-col gap-2.5">
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="flex items-start gap-2.5 min-w-0">
                         <span
-                          key={logoSrc}
-                          className="inline-flex items-center justify-center w-6.5 h-6.5 p-1 rounded-full bg-paper border border-midnight-mouth/12"
+                          className={`${hub.iconBg} w-9 h-9 sm:w-10 sm:h-10 rounded-[11px] sm:rounded-[12px] inline-flex items-center justify-center shrink-0 text-midnight-mouth`}
+                          aria-hidden="true"
                         >
-                          <img
-                            src={logoSrc}
-                            alt=""
-                            width={16}
-                            height={16}
-                            loading="lazy"
-                            decoding="async"
-                            className="w-full h-full object-contain"
-                          />
+                          <HubIcon className="w-4.5 h-4.5 sm:w-5 sm:h-5" />
                         </span>
+                        <div className="min-w-0 flex flex-col gap-0.5">
+                          <h3 className="font-[var(--font-wallop)] font-extrabold text-[16.5px] sm:text-[18.5px] leading-[1.18] tracking-[-0.02em] text-midnight-mouth">
+                            <a
+                              href={hub.href}
+                              onClick={(e) => {
+                                trackFunnelEvent('hub_click');
+                                go(e, hub.href);
+                              }}
+                              onMouseEnter={() => prefetchRouteWithData(hub.href)}
+                              onFocus={() => prefetchRouteWithData(hub.href)}
+                              onPointerDown={() => prefetchRouteWithData(hub.href)}
+                              className="hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 rounded-sm"
+                            >
+                              {hub.title}
+                            </a>
+                          </h3>
+                          <span className="font-[var(--font-mono)] text-[11px] sm:text-[11.5px] font-semibold text-midnight-mouth/65 tabular-nums">
+                            {hub.count}
+                          </span>
+                        </div>
+                      </div>
+                      <div className="flex items-center -space-x-1.5 shrink-0 pt-0.5" aria-hidden="true">
+                        {hub.logos.map((logoSrc) => (
+                          <span
+                            key={logoSrc}
+                            className="inline-flex items-center justify-center w-6 h-6 p-1 rounded-full bg-daylight border border-midnight-mouth/12"
+                          >
+                            <img
+                              src={logoSrc}
+                              alt=""
+                              width={14}
+                              height={14}
+                              loading="lazy"
+                              decoding="async"
+                              className="w-full h-full object-contain"
+                            />
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[13.5px] leading-[1.45] text-ink/80">
+                      {hub.description}
+                    </p>
+
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      {hub.pills.map((pill) => (
+                        <a
+                          key={pill.href}
+                          href={pill.href}
+                          onClick={(e) => {
+                            trackFunnelEvent('hub_click');
+                            go(e, pill.href);
+                          }}
+                          onMouseEnter={() => prefetchRouteWithData(pill.href)}
+                          onFocus={() => prefetchRouteWithData(pill.href)}
+                          onPointerDown={() => prefetchRouteWithData(pill.href)}
+                          className="inline-flex items-center min-h-[28px] rounded-full bg-daylight border border-midnight-mouth/10 px-2.5 py-1 font-[var(--font-wallop)] font-semibold text-[11.5px] leading-none text-midnight-mouth hover:bg-midnight-mouth hover:text-daylight hover:border-midnight-mouth transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
+                        >
+                          {pill.label}
+                        </a>
                       ))}
                     </div>
                   </div>
 
-                  <h3 className="font-[var(--font-wallop)] font-extrabold text-[17px] sm:text-[19px] leading-[1.18] tracking-[-0.02em] text-midnight-mouth">
+                  <div className="pt-2 border-t border-midnight-mouth/8">
                     <a
                       href={hub.href}
                       onClick={(e) => {
@@ -404,62 +465,94 @@ export function HomePage({ onNavigate }: HomePageProps) {
                       onMouseEnter={() => prefetchRouteWithData(hub.href)}
                       onFocus={() => prefetchRouteWithData(hub.href)}
                       onPointerDown={() => prefetchRouteWithData(hub.href)}
-                      className="hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 rounded-sm"
+                      className="group/cta inline-flex items-center gap-1.5 font-[var(--font-wallop)] font-bold text-[12.5px] sm:text-[13.5px] text-midnight-mouth hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 rounded-sm"
                     >
-                      {hub.title}
+                      <span>{hub.cta}</span>
+                      <ArrowRight
+                        className="w-3.5 h-3.5 transition-transform duration-150 group-hover/cta:translate-x-0.5"
+                        aria-hidden="true"
+                      />
                     </a>
-                  </h3>
-
-                  <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[13.5px] leading-[1.45] text-ink/80">
-                    {hub.description}
-                  </p>
-
-                  <div className="flex flex-wrap gap-1.5 pt-1">
-                    {hub.pills.map((pill) => (
-                      <a
-                        key={pill.href}
-                        href={pill.href}
-                        onClick={(e) => {
-                          trackFunnelEvent('hub_click');
-                          go(e, pill.href);
-                        }}
-                        onMouseEnter={() => prefetchRouteWithData(pill.href)}
-                        onFocus={() => prefetchRouteWithData(pill.href)}
-                        onPointerDown={() => prefetchRouteWithData(pill.href)}
-                        className="inline-flex items-center min-h-[28px] rounded-full bg-paper border border-midnight-mouth/12 px-2.5 py-1 font-[var(--font-wallop)] font-semibold text-[11.5px] leading-none text-midnight-mouth hover:bg-midnight-mouth hover:text-daylight hover:border-midnight-mouth transition-colors focus-visible:outline-2 focus-visible:outline-offset-2"
-                      >
-                        {pill.label}
-                      </a>
-                    ))}
                   </div>
-                </div>
-
-                <div className="pt-2 border-t border-midnight-mouth/8">
-                  <a
-                    href={hub.href}
-                    onClick={(e) => {
-                      trackFunnelEvent('hub_click');
-                      go(e, hub.href);
-                    }}
-                    onMouseEnter={() => prefetchRouteWithData(hub.href)}
-                    onFocus={() => prefetchRouteWithData(hub.href)}
-                    onPointerDown={() => prefetchRouteWithData(hub.href)}
-                    className="group/cta inline-flex items-center gap-1.5 font-[var(--font-wallop)] font-bold text-[12.5px] sm:text-[13.5px] text-midnight-mouth hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 rounded-sm"
-                  >
-                    <span>{hub.cta}</span>
-                    <ArrowRight
-                      className="w-3.5 h-3.5 transition-transform duration-150 group-hover/cta:translate-x-0.5"
-                      aria-hidden="true"
-                    />
-                  </a>
-                </div>
-              </article>
-            ))}
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* 5. Learning Highlights (Mobile-Only Horizontal Touch Swipe Carousel; Desktop Grid Unchanged) */}
+      {/* 5. Recently Verified Resources (Moved completely above Learning Highlights) */}
+      <section className="max-w-[1360px] w-full mx-auto px-3 sm:px-6 lg:px-8 content-visibility-auto">
+        <div className="bg-daylight rounded-[16px] sm:rounded-[26px] p-3 sm:p-8 md:p-10 overflow-hidden sm:overflow-visible">
+          <div className="text-center max-w-2xl mx-auto mb-3 sm:mb-8">
+            <h2 className="font-[var(--font-wallop)] font-extrabold text-[19px] sm:text-[32px] lg:text-[38px] leading-[1.08] tracking-[-0.03em] text-midnight-mouth">
+              Recently verified
+            </h2>
+            <p className="font-[var(--font-inter)] text-[12px] sm:text-[15.5px] leading-[1.38] sm:leading-[1.45] text-ink/80 mt-1 sm:mt-2">
+              Checked directly against provider pricing and official documentation.
+            </p>
+          </div>
+
+          <div
+            ref={recentRailRef}
+            data-testid="recently-verified-carousel"
+            onScroll={handleRecentScroll}
+            aria-label="Recently verified resources"
+            className="flex sm:grid sm:grid-cols-2 xl:grid-cols-4 gap-2.5 sm:gap-4 overflow-x-auto sm:overflow-visible snap-x snap-mandatory scroll-px-[11%] sm:scroll-px-0 -mx-3 px-[11%] sm:mx-0 sm:px-0 pb-1 sm:pb-0 no-scrollbar touch-manipulation overscroll-x-contain mb-1 sm:mb-0"
+          >
+            {recentlyVerified.map((offer, idx) => (
+              <div
+                key={offer.identity.slug}
+                data-testid={`recently-verified-slide-${idx}`}
+                className="w-full shrink-0 snap-center sm:w-auto sm:shrink"
+              >
+                <ResourceCard offer={offer} onNavigate={onNavigate} surface="paper" />
+              </div>
+            ))}
+          </div>
+
+          {/* Mobile-only compact dot & active pill indicator inside single >=28px touch target */}
+          <div className="flex sm:hidden items-center justify-center mt-1">
+            <button
+              type="button"
+              data-testid="recent-carousel-dots"
+              aria-label={`Recently verified item ${activeRecentSlide + 1} of ${recentlyVerified.length}. Tap to switch slide.`}
+              onClick={(e) => {
+                const rect = e.currentTarget.getBoundingClientRect();
+                if (e.clientX > 0 && rect.width > 0) {
+                  const idx = Math.min(
+                    recentlyVerified.length - 1,
+                    Math.max(
+                      0,
+                      Math.floor(((e.clientX - rect.left) / rect.width) * recentlyVerified.length)
+                    )
+                  );
+                  scrollToRecentSlide(idx);
+                } else {
+                  scrollToRecentSlide((activeRecentSlide + 1) % recentlyVerified.length);
+                }
+              }}
+              className="min-h-[44px] px-2.5 inline-flex items-center justify-center gap-1.5 rounded-full cursor-pointer"
+            >
+              {recentlyVerified.map((offer, idx) => {
+                const active = idx === activeRecentSlide;
+                return (
+                  <span
+                    key={offer.identity.slug}
+                    data-slide-index={idx}
+                    data-active={active ? 'true' : 'false'}
+                    className={`h-1.5 rounded-full transition-all duration-200 ${
+                      active ? 'w-5 bg-midnight-mouth' : 'w-1.5 bg-midnight-mouth/60'
+                    }`}
+                  />
+                );
+              })}
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Learning Highlights (Mobile-Only Horizontal Touch Swipe Carousel; Desktop Grid Unchanged) */}
       <section className="max-w-[1360px] w-full mx-auto px-3 sm:px-6 lg:px-8 content-visibility-auto">
         <div className="bg-sunshine-yellow rounded-[16px] sm:rounded-[26px] p-3 sm:p-8 md:p-10 overflow-hidden sm:overflow-visible">
           <div className="text-center max-w-2xl mx-auto mb-3 sm:mb-8">
@@ -546,77 +639,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <span>Browse Learning Hub</span>
               <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
             </a>
-          </div>
-        </div>
-      </section>
-
-      {/* 5. Recently Verified Resources (Grey Daylight Frame Box matching Learning Highlights & About Unverified) */}
-      <section className="max-w-[1360px] w-full mx-auto px-3 sm:px-6 lg:px-8 content-visibility-auto">
-        <div className="bg-daylight rounded-[16px] sm:rounded-[26px] p-3 sm:p-8 md:p-10 overflow-hidden sm:overflow-visible">
-          <div className="text-center max-w-2xl mx-auto mb-3 sm:mb-8">
-            <h2 className="font-[var(--font-wallop)] font-extrabold text-[19px] sm:text-[32px] lg:text-[38px] leading-[1.08] tracking-[-0.03em] text-midnight-mouth">
-              Recently verified
-            </h2>
-            <p className="font-[var(--font-inter)] text-[12px] sm:text-[15.5px] leading-[1.38] sm:leading-[1.45] text-ink/80 mt-1 sm:mt-2">
-              Checked directly against provider pricing and official documentation.
-            </p>
-          </div>
-
-          <div
-            ref={recentRailRef}
-            data-testid="recently-verified-carousel"
-            onScroll={handleRecentScroll}
-            aria-label="Recently verified resources"
-            className="flex sm:grid sm:grid-cols-2 xl:grid-cols-4 gap-2.5 sm:gap-4 overflow-x-auto sm:overflow-visible snap-x snap-mandatory scroll-px-[11%] sm:scroll-px-0 -mx-3 px-[11%] sm:mx-0 sm:px-0 pb-1 sm:pb-0 no-scrollbar touch-manipulation overscroll-x-contain mb-1 sm:mb-0"
-          >
-            {recentlyVerified.map((offer, idx) => (
-              <div
-                key={offer.identity.slug}
-                data-testid={`recently-verified-slide-${idx}`}
-                className="w-full shrink-0 snap-center sm:w-auto sm:shrink"
-              >
-                <ResourceCard offer={offer} onNavigate={onNavigate} surface="paper" />
-              </div>
-            ))}
-          </div>
-
-          {/* Mobile-only compact dot & active pill indicator inside single >=28px touch target */}
-          <div className="flex sm:hidden items-center justify-center mt-1">
-            <button
-              type="button"
-              data-testid="recent-carousel-dots"
-              aria-label={`Recently verified item ${activeRecentSlide + 1} of ${recentlyVerified.length}. Tap to switch slide.`}
-              onClick={(e) => {
-                const rect = e.currentTarget.getBoundingClientRect();
-                if (e.clientX > 0 && rect.width > 0) {
-                  const idx = Math.min(
-                    recentlyVerified.length - 1,
-                    Math.max(
-                      0,
-                      Math.floor(((e.clientX - rect.left) / rect.width) * recentlyVerified.length)
-                    )
-                  );
-                  scrollToRecentSlide(idx);
-                } else {
-                  scrollToRecentSlide((activeRecentSlide + 1) % recentlyVerified.length);
-                }
-              }}
-              className="min-h-[44px] px-2.5 inline-flex items-center justify-center gap-1.5 rounded-full cursor-pointer"
-            >
-              {recentlyVerified.map((offer, idx) => {
-                const active = idx === activeRecentSlide;
-                return (
-                  <span
-                    key={offer.identity.slug}
-                    data-slide-index={idx}
-                    data-active={active ? 'true' : 'false'}
-                    className={`h-1.5 rounded-full transition-all duration-200 ${
-                      active ? 'w-5 bg-midnight-mouth' : 'w-1.5 bg-midnight-mouth/60'
-                    }`}
-                  />
-                );
-              })}
-            </button>
           </div>
         </div>
       </section>

@@ -15,7 +15,6 @@ import {
 import type { Offer } from '../../types/resource';
 import {
   formatCardRequirement,
-  formatDate,
   formatPricingModel,
   formatVerificationStatus,
   getCompactLimitPair,
@@ -160,8 +159,6 @@ export const ResourceCard = memo(function ResourceCard({
             <div className="flex items-center gap-1 sm:gap-1.5 font-[var(--font-inter)] text-[11px] sm:text-[12px] leading-[1.25] sm:leading-[1.3] text-ink/75 min-w-0 truncate">
               {statusIcon}
               <span className="shrink-0">{formatVerificationStatus(offer.verification.status)}</span>
-              <span aria-hidden="true" className="shrink-0">·</span>
-              <span className="truncate">{formatDate(offer.verification.last_verified_at)}</span>
             </div>
 
             {requiresStudentId && (

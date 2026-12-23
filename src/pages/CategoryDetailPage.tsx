@@ -29,7 +29,7 @@ import {
   findPrimaryTypeForSubcategory,
   hasMacroTypeGroups,
 } from '../lib/filters/categoryGroups';
-import { formatDate, formatPricingModel } from '../lib/utils/formatters';
+import { formatPricingModel } from '../lib/utils/formatters';
 import type { NavigateOptions } from '../lib/router/useRouter';
 import type { PricingModel, RequirementState, SortOption } from '../types/resource';
 import { CategoryStickerIcon, getCategoryBgClass } from '../components/illustrations/TocaStickers';
@@ -846,9 +846,6 @@ export function CategoryDetailPage({
               {totalInCategoryCount.toLocaleString('en-US')} free options
               {typeof categorySummary?.noCardCount === 'number'
                 ? ` · ${categorySummary.noCardCount.toLocaleString('en-US')} no credit card required`
-                : ''}
-              {categorySummary?.lastVerifiedAt
-                ? ` · Updated ${formatDate(categorySummary.lastVerifiedAt)}`
                 : ''}
               {isPaged ? ` · page ${page}` : ''}
             </p>

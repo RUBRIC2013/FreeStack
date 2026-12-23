@@ -1876,7 +1876,6 @@ export function StacksPage({ slug, onNavigate, onBack }: StacksPageProps) {
           const label = offer?.identity.name ?? formatSlugLabel(effSlug);
           const verdict = offer ? classifyTierGenerosity(offer) : null;
           const gBadge = verdict ? formatGenerosityBadge(verdict.label) : null;
-          const lastVerified = offer?.verification.last_verified_at ?? null;
           const pickerOpen = swappingSlot === layer.slot;
           const suggestedAlts = getSuggestedAlternativeSlugs(layer.slug);
           const categoryHints = baseOffer?.classification.category
@@ -2035,10 +2034,9 @@ export function StacksPage({ slug, onNavigate, onBack }: StacksPageProps) {
                   </div>
                 </div>
 
-                {lastVerified && (
-                  <p className="font-[var(--font-inter)] text-[10.5px] text-ink/55 tabular-nums">
-                    Checked {lastVerified}
-                    {offer?.access.requirements.card_required === 'not_required' ? ' · No credit card' : ''}
+                {offer?.access.requirements.card_required === 'not_required' && (
+                  <p className="font-[var(--font-inter)] text-[10.5px] text-ink/55">
+                    No credit card
                   </p>
                 )}
 

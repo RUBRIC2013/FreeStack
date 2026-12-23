@@ -210,7 +210,7 @@ export function OfferDetailPage({
     quotas.context != null ? `Context window: ${formatQuotaNumber(quotas.context)} tokens.` : '',
     quotas.rpm != null ? `Rate limit: ${formatQuotaNumber(quotas.rpm)} RPM.` : '',
     quotas.rpd != null ? `Daily cap: ${formatQuotaNumber(quotas.rpd)} RPD.` : '',
-    `Evidence: ${evidenceLabel}${offer.verification.last_verified_at ? ` (verified ${offer.verification.last_verified_at})` : ''}.`,
+    `Evidence: ${evidenceLabel}.`,
   ].filter(Boolean);
 
   return (
@@ -688,8 +688,8 @@ export function OfferDetailPage({
                   a: offer.links.official,
                 },
                 {
-                  q: '10. When was it last verified?',
-                  a: `${formatVerificationStatus(offer.verification.status)} on ${formatDate(offer.verification.last_verified_at)}`,
+                  q: '10. Verification status?',
+                  a: `${formatVerificationStatus(offer.verification.status)}`,
                 },
               ].map((item) => (
                 <div key={item.q} className="bg-paper rounded-[11px] sm:rounded-[14px] p-2.5 sm:p-3.5 flex flex-col gap-0.5">
@@ -714,7 +714,7 @@ export function OfferDetailPage({
                 </h2>
               </div>
               <span className="font-[var(--font-inter)] text-[11px] sm:text-[12.5px] text-ink/75 tabular-nums">
-                Schema v{offer.schema_version} · Updated {formatDate(offer.metadata.updated_at)}
+                Schema v{offer.schema_version}
               </span>
             </div>
 
@@ -755,8 +755,7 @@ export function OfferDetailPage({
                           className="font-[var(--font-inter)] text-[11px] sm:text-[12px] text-midnight-mouth underline underline-offset-4 break-all inline-flex items-center gap-1"
                         >
                           <span>
-                            {src.source_type.replace('_', ' ')} (checked {formatDate(src.checked_at)}):{' '}
-                            {src.url}
+                            {src.source_type.replace('_', ' ')}: {src.url}
                           </span>
                           <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
                         </a>
@@ -933,12 +932,6 @@ export function OfferDetailPage({
             </div>
 
             <dl className="flex flex-col gap-1.5 sm:gap-2.5 pt-2.5 sm:pt-3.5 border-t border-midnight-mouth/10 font-[var(--font-inter)] text-[12px] sm:text-[13.5px]">
-              <div className="flex items-baseline justify-between gap-2">
-                <dt className="text-ink/70 shrink-0">Last verified</dt>
-                <dd className="font-semibold text-midnight-mouth tabular-nums text-right">
-                  {formatDate(offer.verification.last_verified_at)}
-                </dd>
-              </div>
               <div className="flex items-baseline justify-between gap-2">
                 <dt className="text-ink/70 shrink-0">Pricing model</dt>
                 <dd className="font-semibold text-midnight-mouth text-right break-words">

@@ -717,11 +717,6 @@ export function ComparePage({ slug, onNavigate, onBack }: ComparePageProps) {
               <td className="py-3.5 px-4 align-top">{formatNotes(leftOffer)}</td>
               <td className="py-3.5 px-4 align-top">{formatNotes(rightOffer)}</td>
             </tr>
-            <tr className="border-b border-midnight-mouth/10">
-              <td className="py-3.5 pr-4 font-semibold text-midnight-mouth">Last verified</td>
-              <td className="py-3.5 px-4">{leftOffer?.verification.last_verified_at ?? '—'}</td>
-              <td className="py-3.5 px-4">{rightOffer?.verification.last_verified_at ?? '—'}</td>
-            </tr>
             <tr>
               <td className="py-3.5 pr-4 font-semibold text-midnight-mouth">Links</td>
               {[

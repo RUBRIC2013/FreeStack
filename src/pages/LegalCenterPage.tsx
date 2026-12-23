@@ -858,7 +858,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                   2. Quotas, Card Policies &amp; “Verify Before Use” Disclaimer
                 </h2>
                 <p className="font-[var(--font-inter)] text-[13.5px] sm:text-[14px] leading-[1.55] text-ink/90">
-                  While every verified record on FreeStack cites official HTTPS documentation and displays a <code className="font-[var(--font-mono)] text-[12px] bg-paper px-1.5 py-0.5 rounded">last_verified_at</code> date, third-party providers may modify their free quotas, rate limits, regional restrictions, student eligibility criteria, or credit-card requirements at any time without notice to FreeStack. You are solely responsible for verifying current pricing and billing thresholds on the provider&apos;s official website before deploying workloads or entering payment credentials.
+                  While every verified record on FreeStack cites official HTTPS documentation, third-party providers may modify their free quotas, rate limits, regional restrictions, student eligibility criteria, or credit-card requirements at any time without notice to FreeStack. You are solely responsible for verifying current pricing and billing thresholds on the provider&apos;s official website before deploying workloads or entering payment credentials.
                 </p>
               </article>
 

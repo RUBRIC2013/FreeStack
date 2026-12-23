@@ -70,8 +70,8 @@ export function buildCollectionMarkdown(
     '',
     `Total verified rows: ${formatCatalogCount(total)} (showing ${formatCatalogCount(rows.length)}).`,
     '',
-    '| Resource | Provider | Card rule | Generosity | Last verified |',
-    '| --- | --- | --- | --- | --- |',
+    '| Resource | Provider | Card rule | Generosity |',
+    '| --- | --- | --- | --- |',
   ];
 
   for (const o of rows) {
@@ -82,9 +82,8 @@ export function buildCollectionMarkdown(
         : o.access.requirements.card_required === 'required'
           ? 'Card required'
           : 'Unknown';
-    const verifiedAt = o.verification.last_verified_at ?? 'unknown';
     lines.push(
-      `| [${o.identity.name}](${ORIGIN}/offer/${encodeURIComponent(o.identity.slug)}) | ${o.identity.provider} | ${card} | ${formatGenerosityLabel(verdict.label)} | ${verifiedAt} |`,
+      `| [${o.identity.name}](${ORIGIN}/offer/${encodeURIComponent(o.identity.slug)}) | ${o.identity.provider} | ${card} | ${formatGenerosityLabel(verdict.label)} |`,
     );
   }
 

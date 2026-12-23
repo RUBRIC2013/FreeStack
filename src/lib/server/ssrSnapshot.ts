@@ -188,11 +188,7 @@ function renderOfferExpandedList(items: Offer[]): string {
         `Credit card: ${escapeHtmlText(req.card_required.replace(/_/g, ' '))}`,
         `Account: ${escapeHtmlText(req.account_required.replace(/_/g, ' '))}`,
         `Validity: ${escapeHtmlText(formatValidity(offer))}`,
-        `Verification: ${escapeHtmlText(offer.verification.status)}${
-          offer.verification.last_verified_at
-            ? ` (last verified ${escapeHtmlText(offer.verification.last_verified_at)})`
-            : ''
-        }`,
+        `Verification: ${escapeHtmlText(offer.verification.status)}`,
         `Category: ${escapeHtmlText(offer.classification.category)} / ${escapeHtmlText(offer.classification.subcategory)}`,
         `Eligibility: ${eligibilityParts.join('; ')}`,
       ];
@@ -257,7 +253,7 @@ function renderEvidenceSection(offer: Offer): string {
       if (!href) return '';
       return `<li><a href="${href}" rel="noopener noreferrer">${escapeHtmlText(
         source.source_type.replace(/_/g, ' ')
-      )} documentation</a> — checked ${escapeHtmlText(source.checked_at)}</li>`;
+      )} documentation</a></li>`;
     })
     .filter(Boolean)
     .join('');
@@ -544,7 +540,7 @@ function renderOfferSnapshot(offer: Offer, ctx: SsrSnapshotContext): string {
     quotas.context != null ? `Context window: ${formatQuotaNumber(quotas.context)} tokens.` : '',
     quotas.rpm != null ? `Rate limit: ${formatQuotaNumber(quotas.rpm)} RPM.` : '',
     quotas.rpd != null ? `Daily cap: ${formatQuotaNumber(quotas.rpd)} RPD.` : '',
-    `Evidence source: ${evidenceLabel}${verifiedDate ? ` (last verified ${verifiedDate})` : ''}.`,
+    `Evidence source: ${evidenceLabel}.`,
   ]
     .filter(Boolean)
     .join(' ');
@@ -606,7 +602,7 @@ function renderOfferSnapshot(offer: Offer, ctx: SsrSnapshotContext): string {
       cat
         ? `<a href="/category/${encodeURIComponent(cat.slug)}">${escapeHtmlText(cat.name)}</a>`
         : escapeHtmlText(offer.classification.category)
-    } (${escapeHtmlText(offer.classification.subcategory)})</li><li><strong>Status:</strong> ${escapeHtmlText(offer.verification.status)}${verifiedDate ? ` (last verified ${escapeHtmlText(verifiedDate)})` : ''}</li></ul>${limitsHtml ? `<h3>Documented Free Limits</h3><ul>${limitsHtml}</ul>` : ''}${
+    } (${escapeHtmlText(offer.classification.subcategory)})</li><li><strong>Status:</strong> ${escapeHtmlText(offer.verification.status)}</li></ul>${limitsHtml ? `<h3>Documented Free Limits</h3><ul>${limitsHtml}</ul>` : ''}${
       restrictionsHtml ? `<h3>Key Restrictions &amp; Notes</h3><ul>${restrictionsHtml}</ul>` : ''
     }<p>Official source (${escapeHtmlText(evidenceLabel)}): <a href="${officialHref}" rel="noopener noreferrer">${escapeHtmlText(
       offer.identity.provider
@@ -675,7 +671,7 @@ function renderCollectionDetailSnapshot(
     : [];
   const tableHtml =
     tableRowsPool.length > 0
-      ? `<section><h2>Comparison Table (${tableRowsPool.length.toLocaleString('en-US')} of ${allMatching.length.toLocaleString('en-US')} shown)</h2><table><thead><tr><th>Name</th><th>Provider</th><th>Card rule</th><th>Zero friction</th><th>Evidence</th><th>Last verified</th></tr></thead><tbody>${tableRowsPool
+      ? `<section><h2>Comparison Table (${tableRowsPool.length.toLocaleString('en-US')} of ${allMatching.length.toLocaleString('en-US')} shown)</h2><table><thead><tr><th>Name</th><th>Provider</th><th>Card rule</th><th>Zero friction</th><th>Evidence</th></tr></thead><tbody>${tableRowsPool
           .map((o) => {
             const zf = assessZeroFriction(o);
             const zfLabel = zf.passesStrict
@@ -683,7 +679,7 @@ function renderCollectionDetailSnapshot(
               : zf.unknownFields.length > 0
                 ? `Unknown (${zf.unknownFields.join(', ')})`
                 : 'No';
-            return `<tr><td><a href="/offer/${encodeURIComponent(o.identity.slug)}">${escapeHtmlText(o.identity.name)}</a></td><td>${escapeHtmlText(o.identity.provider)}</td><td>${escapeHtmlText(o.access.requirements.card_required.replace(/_/g, ' '))}</td><td>${escapeHtmlText(zfLabel)}</td><td>${escapeHtmlText(formatEvidenceTypeLabel(inferEvidenceType(o)))}</td><td>${escapeHtmlText(o.verification.last_verified_at ?? 'unknown')}</td></tr>`;
+            return `<tr><td><a href="/offer/${encodeURIComponent(o.identity.slug)}">${escapeHtmlText(o.identity.name)}</a></td><td>${escapeHtmlText(o.identity.provider)}</td><td>${escapeHtmlText(o.access.requirements.card_required.replace(/_/g, ' '))}</td><td>${escapeHtmlText(zfLabel)}</td><td>${escapeHtmlText(formatEvidenceTypeLabel(inferEvidenceType(o)))}</td></tr>`;
           })
           .join('')}</tbody></table>${
           allMatching.length > tableRowsPool.length && parentCat
@@ -1074,7 +1070,6 @@ function renderCompareDetailSnapshot(
           `<tr><th>Account Required</th><td>${escapeHtmlText(left.access.requirements.account_required.replace(/_/g, ' '))}</td><td>${escapeHtmlText(right.access.requirements.account_required.replace(/_/g, ' '))}</td></tr>`,
           `<tr><th>Validity</th><td>${escapeHtmlText(formatValidity(left))}</td><td>${escapeHtmlText(formatValidity(right))}</td></tr>`,
           `<tr><th>Verification Status</th><td>${escapeHtmlText(left.verification.status)}</td><td>${escapeHtmlText(right.verification.status)}</td></tr>`,
-          `<tr><th>Last Verified</th><td>${escapeHtmlText(left.verification.last_verified_at ?? '—')}</td><td>${escapeHtmlText(right.verification.last_verified_at ?? '—')}</td></tr>`,
           // Same limit wording as the expanded list: a null value is unknown, so
           // it reads `See official docs` rather than asserting a bare "Free".
           `<tr><th>Primary Free Limit</th><td>${formatFreeLimits(left)[0]}</td><td>${formatFreeLimits(right)[0]}</td></tr>`,

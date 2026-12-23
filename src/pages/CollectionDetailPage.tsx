@@ -25,7 +25,7 @@ import {
   OffersErrorState,
 } from '../components/offers/CardGridSkeleton';
 import { ErrorFallbackPage } from '../components/layout/ErrorFallbackPage';
-import { formatCardRequirement, formatDate } from '../lib/utils/formatters';
+import { formatCardRequirement } from '../lib/utils/formatters';
 import {
   assessZeroFriction,
   formatEvidenceTypeLabel,
@@ -86,14 +86,6 @@ export function CollectionDetailPage({
     loadMore,
     retry,
   } = usePaginatedOffersQuery(effectiveQueryString, 24, { enabled: Boolean(collection) });
-
-  const lastUpdated = useMemo(() => {
-    const dates = items
-      .map((o) => o.verification.last_verified_at)
-      .filter((d): d is string => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d))
-      .sort();
-    return dates[dates.length - 1] ?? null;
-  }, [items]);
 
   // Build-time summary (full-catalog totals) from /_data/collection-summaries.json,
   // emitted by scripts/build-pages.ts. Never computed from client-loaded rows.
@@ -234,11 +226,6 @@ export function CollectionDetailPage({
           {total > 0 && (
             <span className="bg-midnight-mouth text-daylight font-[var(--font-wallop)] font-semibold text-[11px] sm:text-[12.5px] rounded-full px-3 py-1 tabular-nums">
               {total.toLocaleString('en-US')} free resources
-            </span>
-          )}
-          {lastUpdated && (
-            <span className="bg-paper/90 text-midnight-mouth font-[var(--font-wallop)] font-semibold text-[11px] sm:text-[12px] rounded-full px-3 py-1 tabular-nums">
-              Last updated {lastUpdated}
             </span>
           )}
         </div>
@@ -388,21 +375,12 @@ console.log(res.status, data);`}
                   <th scope="col" className="py-1.5 pr-2 font-semibold">Card rule</th>
                   <th scope="col" className="py-1.5 pr-2 font-semibold">Zero friction</th>
                   <th scope="col" className="py-1.5 pr-2 font-semibold hidden md:table-cell">Evidence</th>
-                  <th scope="col" className="py-1.5 font-semibold">
-                    <button
-                      type="button"
-                      onClick={() => setSortCol('verified')}
-                      className="underline-offset-4 hover:underline cursor-pointer"
-                    >
-                      Verified {sortCol === 'verified' ? '↓' : ''}
-                    </button>
-                  </th>
                 </tr>
               </thead>
               <tbody>
                 {filteredTableItems.length === 0 ? (
                   <tr>
-                    <td colSpan={5} className="py-4 font-[var(--font-inter)] text-[12.5px] text-ink/75">
+                    <td colSpan={4} className="py-4 font-[var(--font-inter)] text-[12.5px] text-ink/75">
                       No loaded listings strictly confirm zero friction yet (silent phone/KYC/waitlist fields stay labeled unknown).
                     </td>
                   </tr>
@@ -434,7 +412,6 @@ console.log(res.status, data);`}
                         <td className="py-2 pr-2">{formatCardRequirement(offer.access.requirements.card_required)}</td>
                         <td className="py-2 pr-2 text-[12px]">{zfText}</td>
                         <td className="py-2 pr-2 hidden md:table-cell text-[12px]">{formatEvidenceTypeLabel(inferEvidenceType(offer))}</td>
-                        <td className="py-2 tabular-nums">{formatDate(offer.verification.last_verified_at)}</td>
                       </tr>
                     );
                   })
@@ -468,8 +445,7 @@ console.log(res.status, data);`}
                 <tr className="font-[var(--font-inter)] text-[11px] sm:text-[12px] text-ink/70">
                   <th scope="col" className="py-1.5 pr-2 font-semibold">#</th>
                   <th scope="col" className="py-1.5 pr-2 font-semibold">Server</th>
-                  <th scope="col" className="py-1.5 pr-2 font-semibold hidden sm:table-cell">Card rule</th>
-                  <th scope="col" className="py-1.5 font-semibold">Verified</th>
+                  <th scope="col" className="py-1.5 font-semibold hidden sm:table-cell">Card rule</th>
                 </tr>
               </thead>
               <tbody>
@@ -492,10 +468,9 @@ console.log(res.status, data);`}
                       </a>{' '}
                       <span className="text-ink/70">by {offer.identity.provider}</span>
                     </td>
-                    <td className="py-2 pr-2 hidden sm:table-cell">
+                    <td className="py-2 hidden sm:table-cell">
                       {formatCardRequirement(offer.access.requirements.card_required)}
                     </td>
-                    <td className="py-2 tabular-nums">{formatDate(offer.verification.last_verified_at)}</td>
                   </tr>
                 ))}
               </tbody>

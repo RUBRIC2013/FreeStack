@@ -137,7 +137,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Compare GitHub Copilot Free (2K completions + AI Credits) with Devin Desktop, Antigravity, Kiro, TRAE, Continue, Cline, Zed & Copilot Student.',
     heading: 'Free GitHub Copilot Alternatives for Developers',
     summary:
-      'GitHub Copilot Free gives individuals 2,000 completions/month plus metered AI Credits (1 credit = $0.01 USD, moved June 2026). Compare free AI IDEs, open-source autocomplete extensions, and student programs with honest commercial-use notes. Last verified Dec 2026.',
+      'GitHub Copilot Free gives individuals 2,000 completions/month plus metered AI Credits (1 credit = $0.01 USD, moved June 2026). Compare free AI IDEs, open-source autocomplete extensions, and student programs with honest commercial-use notes.',
     editorialNote:
       'Devin Desktop (formerly Windsurf, rebranded by Cognition June 2, 2026), Kiro (50 credits/mo), TRAE (one-time starter model allowance), and Google Antigravity Free (personal accounts only; commercial use restricted) cover hosted agentic IDEs. Continue, Cline, and Zed stay open source, while verified students can claim GitHub Copilot Student at $0 with monthly AI Credits and auto model selection.',
     accentColor: 'sky-blue',
@@ -183,9 +183,9 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'OpenAI Codex CLI is Apache-2.0 open source; cloud coding needs ChatGPT Plus/Pro or an API key. Compare free coding agents and zero-card API gateways.',
     heading: 'Free OpenAI Codex CLI Alternatives',
     summary:
-      'OpenAI Codex CLI (`openai/codex`) ships as an Apache-2.0 binary, but using OpenAI frontier models requires a paid ChatGPT Plus/Pro subscription or metered API key (local OSS models work via `--oss` / Ollama). Last verified Dec 2026.',
+      'OpenAI Codex CLI (`openai/codex`) ships as an Apache-2.0 binary, but using OpenAI frontier models requires a paid ChatGPT Plus/Pro subscription or metered API key (local OSS models work via `--oss` / Ollama).',
     editorialNote:
-      'If you do not want to pay for ChatGPT Plus ($20/mo) or OpenAI API token billing—and lack local GPU hardware for `codex --oss`—swap in Apache-2.0/MIT open-source agents paired with free hosted coding gateways. OpenCode Zen routes to free coding models with zero card, while Aider, Cline, and Continue let you bring any free API key (Gemini API, Groq, Cerebras, OpenRouter). Last verified Dec 2026.',
+      'If you do not want to pay for ChatGPT Plus ($20/mo) or OpenAI API token billing—and lack local GPU hardware for `codex --oss`—swap in Apache-2.0/MIT open-source agents paired with free hosted coding gateways. OpenCode Zen routes to free coding models with zero card, while Aider, Cline, and Continue let you bring any free API key (Gemini API, Groq, Cerebras, OpenRouter).',
     accentColor: 'tangerine',
     offerSlugs: [
       'opencode-zen-free-coding-gateway',
@@ -219,9 +219,9 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Google ended Gemini CLI consumer free access Jun 18, 2026 (moved to Antigravity CLI). Compare free open-source coding agent alternatives.',
     heading: 'Free Gemini CLI Alternatives for Terminal Coding',
     summary:
-      'On June 18, 2026, Google stopped serving Gemini CLI requests for individual free consumer accounts, directing personal users to Antigravity CLI (`agy`) or a separate AI Studio API key. Compare open-source coding agents you can run at $0. Last verified Dec 2026.',
+      'On June 18, 2026, Google stopped serving Gemini CLI requests for individual free consumer accounts, directing personal users to Antigravity CLI (`agy`) or a separate AI Studio API key. Compare open-source coding agents you can run at $0.',
     editorialNote:
-      'While enterprise Gemini Code Assist paths and standalone Gemini API keys remain separate, developers looking for an open-source terminal or IDE replacement after the June 18, 2026 consumer cutoff can pair Aider, Cline, or Continue with a free Google AI Studio API key—or use OpenCode Zen for a ready-to-run free coding gateway with zero card required. Last verified Dec 2026.',
+      'While enterprise Gemini Code Assist paths and standalone Gemini API keys remain separate, developers looking for an open-source terminal or IDE replacement after the June 18, 2026 consumer cutoff can pair Aider, Cline, or Continue with a free Google AI Studio API key—or use OpenCode Zen for a ready-to-run free coding gateway with zero card required.',
     accentColor: 'sky-blue',
     offerSlugs: [
       'opencode-zen-free-coding-gateway',
@@ -255,7 +255,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Compare ChatGPT Free with DeepSeek Chat, Mistral Vibe, Qwen Chat (non-commercial), Gemini API, Ollama, and Open WebUI — privacy & license noted.',
     heading: 'Free ChatGPT Alternatives for Everyday & Dev Work',
     summary:
-      'Compare ChatGPT’s no-card free tier against hosted AI assistants and private local runners, with commercial-use, privacy, and data-training defaults clearly flagged. Last verified Dec 2026.',
+      'Compare ChatGPT’s no-card free tier against hosted AI assistants and private local runners, with commercial-use, privacy, and data-training defaults clearly flagged.',
     editorialNote:
       'ChatGPT Free covers unlimited everyday text chats (rolling limits on uploads, images, and advanced models). For European hosting, Mistral Vibe Free offers daily allowances — note non-enterprise data is eligible for model training unless opted out in Admin > Vibe > Privacy. Qwen Chat is strictly non-commercial under consumer ToS, and DeepSeek Chat warns against confidential data under PRC-governed terms (with dynamic peak throttling). For full privacy and commercial control, run Ollama locally with Open WebUI.',
     accentColor: 'bubblegum-pink',
@@ -294,7 +294,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Midjourney is paid-only ($10/mo+; Pro/Mega over $1M revenue). Compare free image generators: FLUX.2 dev, ComfyUI local, and Recraft AI vectors.',
     heading: 'Free Midjourney Alternatives for AI Image Gen',
     summary:
-      'Midjourney has no permanent free tier (Basic starts around $10/mo; companies exceeding $1M gross annual revenue require Pro or Mega plans). Compare free hosted image generators and local open-source pipelines. Last verified Dec 2026.',
+      'Midjourney has no permanent free tier (Basic starts around $10/mo; companies exceeding $1M gross annual revenue require Pro or Mega plans). Compare free hosted image generators and local open-source pipelines.',
     editorialNote:
       'Because Ideogram Free grants 0 credits to new accounts, it is intentionally excluded here. Instead, use FLUX.2 dev via Cloudflare Workers AI (10,000 Neurons/day free), run ComfyUI (GPL-3.0) locally for unlimited FLUX/SDXL/Wan generation on your own GPU, or pick Recraft AI (30 free daily credits) for editable SVG vectors, icons, and illustrations.',
     accentColor: 'bubblegum-pink',
@@ -329,7 +329,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Adobe Photoshop has no free desktop/web tier (7-day card trial only). Compare Photopea, GIMP, Krita, Inkscape & Penpot for $0.',
     heading: 'Free Adobe Photoshop Alternatives for Image Editing',
     summary:
-      'Adobe Photoshop has no permanent free desktop or web tier — only a 7-day trial requiring a payment card. Switch to browser-based PSD editors and open-source creative suites with zero subscriptions. Last verified Dec 2026.',
+      'Adobe Photoshop has no permanent free desktop or web tier — only a 7-day trial requiring a payment card. Switch to browser-based PSD editors and open-source creative suites with zero subscriptions.',
     editorialNote:
       'Photopea opens native PSD, AI, XD, PDF, and RAW files right in your browser with zero watermarks (ad-supported free tier; limited undo history/AI credits vs $5/mo Premium). For offline power, choose GIMP (GPLv3 raster editing) or Krita (GPLv3 digital painting), pair Inkscape for vector artwork, and use Penpot (MPL-2.0) for collaborative UI layouts.',
     accentColor: 'sky-blue',
@@ -366,7 +366,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Canva Free includes 1.6M+ templates, 4.7M+ media & 5 GB storage. Compare it with Penpot, Excalidraw, Figma Starter, and Inkscape.',
     heading: 'Free Canva Pro Alternatives for Design & Graphics',
     summary:
-      'Canva’s forever-free tier remains generous (1.6M+ free templates, 4.7M+ free media assets, 5 GB cloud storage, and 1 basic 3-color Brand Kit). Compare it with open-source vector and diagram tools when you outgrow Pro paywalls. Last verified Dec 2026.',
+      'Canva’s forever-free tier remains generous (1.6M+ free templates, 4.7M+ free media assets, 5 GB cloud storage, and 1 basic 3-color Brand Kit). Compare it with open-source vector and diagram tools when you outgrow Pro paywalls.',
     editorialNote:
       'Stay on Canva Free for quick social graphics, decks, and templates without a credit card. Move to Penpot (MPL-2.0) when you want unrestricted files and SVG/CSS-native collaboration, Figma Starter for UI/product prototyping (unlimited personal drafts), Inkscape for print-ready vector logos and posters, or Excalidraw for instant architecture sketches.',
     accentColor: 'bubblegum-pink',
@@ -398,7 +398,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Compare LibreOffice, ONLYOFFICE Docs CE, CryptPad (1 GB E2EE), Microsoft 365 Web (non-commercial, 5 GB) & AppFlowy — no card required.',
     heading: 'Free Microsoft 365 & Office Alternatives',
     summary:
-      'Microsoft 365 for the Web is free only for personal consumer accounts (browser/mobile apps, 5 GB OneDrive, 15 GB Outlook, no desktop apps). Compare open-source offline suites and self-hosted collaborative docs. Last verified Dec 2026.',
+      'Microsoft 365 for the Web is free only for personal consumer accounts (browser/mobile apps, 5 GB OneDrive, 15 GB Outlook, no desktop apps). Compare open-source offline suites and self-hosted collaborative docs.',
     editorialNote:
       'For commercial and offline work, LibreOffice (MPL-2.0) delivers full desktop Word/Excel/PowerPoint compatibility with zero account needed. ONLYOFFICE Docs Community (AGPL-3.0) offers real-time OOXML team editing (note AGPLv3 §13 if embedding in commercial SaaS), CryptPad gives zero-knowledge encrypted collaboration (1 GB free on cryptpad.fr or self-host unlimited), and AppFlowy covers modular workspace docs.',
     accentColor: 'sky-blue',
@@ -435,7 +435,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'EU-built or self-hostable developer tools: Mistral Vibe, Coolify, Penpot, Brevo, Docmost, Scaleway (card+KYC), Hetzner, Plausible & CryptPad.',
     heading: 'Free EU & GDPR-Friendly Developer Alternatives',
     summary:
-      'Curated European-built platforms, EU-region clouds, and self-hostable open-source tools for teams seeking GDPR data residency — with card, KYC, and non-free VM caveats disclosed upfront. Last verified Dec 2026.',
+      'Curated European-built platforms, EU-region clouds, and self-hostable open-source tools for teams seeking GDPR data residency — with card, KYC, and non-free VM caveats disclosed upfront.',
     editorialNote:
       'Mistral Vibe Free (France; opt out of model training in Admin > Vibe > Privacy), Brevo (France; 300 emails/day free), Penpot (Spain; MPL-2.0), Plausible CE (Estonia; AGPL-3.0 self-host only — Cloud is 30d trial), and CryptPad (France; 1 GB encrypted free) all avoid US vendor lock-in. Note cloud exceptions: Scaleway requires a payment card (€1 hold) plus government ID/selfie KYC, and Hetzner has NO free VMs (only DNS Console, Firewalls, and VPC are free; CX23 starts around €5.49/mo excl. VAT). Coolify, Docmost, and Mockoon run on your own EU VPS or laptop.',
     accentColor: 'grass-green',
@@ -546,7 +546,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Railway gives $5 one-time starter credit (no card). Compare Render, Koyeb, Coolify, Dokploy & Cloudflare Pages for ongoing $0 hosting.',
     heading: 'Free Railway Alternatives for Backends & Databases',
     summary:
-      'Railway offers a one-time $5 starter credit (no card required) rather than a recurring monthly free tier. Compare always-free PaaS tiers and open-source self-hostable deployment panels. Last verified Dec 2026.',
+      'Railway offers a one-time $5 starter credit (no card required) rather than a recurring monthly free tier. Compare always-free PaaS tiers and open-source self-hostable deployment panels.',
     editorialNote:
       'Choose Render for recurring 750 free web-service hours/mo (spins down after 15m idle) and 100 GB static bandwidth, or Koyeb for 1 always-on free micro container (512 MB RAM, 0.1 vCPU). For edge workloads, Cloudflare Pages & Workers ships unmetered static bandwidth and 100K Worker requests/day. If you own a VPS, Coolify and Dokploy replicate Railway’s Git-push Docker experience with zero per-service fees.',
     accentColor: 'grass-green',
@@ -579,9 +579,9 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Compare AWS Free Tier (up to $200 credits, 12-mo S3 5 GB) with always-free clouds. Card-required tiers flagged vs zero-card B2, Supabase & Cloudflare.',
     heading: 'Free AWS Free Tier & S3 Alternatives',
     summary:
-      'This hub merges AWS Free Tier and Amazon S3 alternatives to avoid duplicate pages. New AWS accounts receive up to $200 in credits ($100 at signup + up to $100 via onboarding tasks, lasting up to 6 months) plus a 12-month S3 5 GB trial—both requiring a payment card. Last verified Dec 2026.',
+      'This hub merges AWS Free Tier and Amazon S3 alternatives to avoid duplicate pages. New AWS accounts receive up to $200 in credits ($100 at signup + up to $100 via onboarding tasks, lasting up to 6 months) plus a 12-month S3 5 GB trial—both requiring a payment card.',
     editorialNote:
-      'Amazon S3’s 5 GB Standard tier expires after 12 months rather than staying Always Free, and AWS always requires a payment method for identity verification. Below, card-required alternatives are flagged explicitly: Oracle Cloud Always Free (`card=required`), Google Cloud Run Always Free (`card=required`, billing account mandatory), and Cloudflare R2 (`card=required`, 10 GB/mo with $0 egress). For strict zero-card setups, pick Cloudflare Pages & Workers, Backblaze B2 (10 GB forever-free, free egress up to 3x avg storage), Supabase, or self-hosted MinIO (note: `minio/minio` community repo is AGPLv3 source-only/archived read-only). Last verified Dec 2026.',
+      'Amazon S3’s 5 GB Standard tier expires after 12 months rather than staying Always Free, and AWS always requires a payment method for identity verification. Below, card-required alternatives are flagged explicitly: Oracle Cloud Always Free (`card=required`), Google Cloud Run Always Free (`card=required`, billing account mandatory), and Cloudflare R2 (`card=required`, 10 GB/mo with $0 egress). For strict zero-card setups, pick Cloudflare Pages & Workers, Backblaze B2 (10 GB forever-free, free egress up to 3x avg storage), Supabase, or self-hosted MinIO (note: `minio/minio` community repo is AGPLv3 source-only/archived read-only).',
     accentColor: 'tangerine',
     offerSlugs: [
       'cloudflare-pages-workers',
@@ -618,9 +618,9 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Supabase Free caps at 2 active projects, 500 MB Postgres, and pauses after 7 days idle. Compare Appwrite, PocketBase, Convex, Neon, and Turso free tiers.',
     heading: 'Free Supabase Alternatives for Postgres & BaaS',
     summary:
-      'Supabase’s Free plan includes 2 active projects, 500 MB database storage, 50,000 Auth MAUs, and 5 GB egress—but pauses inactive projects after 7 days with no daily backups. Compare always-on, single-file, and higher-project-count alternatives. Last verified Dec 2026.',
+      'Supabase’s Free plan includes 2 active projects, 500 MB database storage, 50,000 Auth MAUs, and 5 GB egress—but pauses inactive projects after 7 days with no daily backups. Compare always-on, single-file, and higher-project-count alternatives.',
     editorialNote:
-      'If 2 concurrent projects or the 7-day idle pause get in your way, Neon gives you 10 serverless Postgres projects (0.5 GB each, scale-to-zero after 5 minutes without manual unpausing), Turso offers 100 SQLite/libSQL databases (5 GB total), and PocketBase packs Auth + Realtime + SQLite into a single MIT-licensed Go binary you can host anywhere. Appwrite and Convex deliver complete open-source BaaS alternatives with zero credit card required. Last verified Dec 2026.',
+      'If 2 concurrent projects or the 7-day idle pause get in your way, Neon gives you 10 serverless Postgres projects (0.5 GB each, scale-to-zero after 5 minutes without manual unpausing), Turso offers 100 SQLite/libSQL databases (5 GB total), and PocketBase packs Auth + Realtime + SQLite into a single MIT-licensed Go binary you can host anywhere. Appwrite and Convex deliver complete open-source BaaS alternatives with zero credit card required.',
     accentColor: 'grass-green',
     offerSlugs: [
       'appwrite-cloud-open-source-baas',
@@ -655,9 +655,9 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Docker Desktop requires a paid plan for organizations with 250+ employees or $10M+ annual revenue. Compare Apache-2.0 Podman, Rancher Desktop, and OrbStack.',
     heading: 'Free Docker Desktop Alternatives for Containers',
     summary:
-      'Under the Docker Subscription Service Agreement, Docker Desktop is free only for personal, education, open-source, or businesses with fewer than 250 employees AND less than $10M in annual revenue. Compare drop-in free and Apache-2.0 alternatives. Last verified Dec 2026.',
+      'Under the Docker Subscription Service Agreement, Docker Desktop is free only for personal, education, open-source, or businesses with fewer than 250 employees AND less than $10M in annual revenue. Compare drop-in free and Apache-2.0 alternatives.',
     editorialNote:
-      'For commercial teams exceeding Docker Desktop’s 250-employee or $10M-revenue threshold, Podman (with Podman Desktop) and Rancher Desktop are both licensed under Apache-2.0—100% free for enterprise and commercial use with zero seat fees. On macOS, OrbStack delivers ultra-fast containers and Linux VMs free strictly for personal/non-commercial use (commercial/freelance use over $10K/yr requires OrbStack Pro at $8/user/mo). Underlying Docker Engine/Moby components also remain open source. Last verified Dec 2026.',
+      'For commercial teams exceeding Docker Desktop’s 250-employee or $10M-revenue threshold, Podman (with Podman Desktop) and Rancher Desktop are both licensed under Apache-2.0—100% free for enterprise and commercial use with zero seat fees. On macOS, OrbStack delivers ultra-fast containers and Linux VMs free strictly for personal/non-commercial use (commercial/freelance use over $10K/yr requires OrbStack Pro at $8/user/mo). Underlying Docker Engine/Moby components also remain open source.',
     accentColor: 'sky-blue',
     offerSlugs: [
       'podman-rootless-containers',
@@ -691,9 +691,9 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'ngrok Free caps at 1 GB bandwidth and 20,000 HTTP requests/mo (plus browser interstitial). Compare Cloudflare Tunnel, Tailscale, Pinggy, zrok, and bore.',
     heading: 'Free ngrok Alternatives for Tunneling Localhost',
     summary:
-      'ngrok’s Free tier gives you 1 static dev domain, 1 GB bandwidth/mo, and 20,000 HTTP requests/mo—with a browser warning page on HTML traffic (TCP requires card verification for 5,000 connections/mo). Compare unlimited and open-source tunnel alternatives. Last verified Dec 2026.',
+      'ngrok’s Free tier gives you 1 static dev domain, 1 GB bandwidth/mo, and 20,000 HTTP requests/mo—with a browser warning page on HTML traffic (TCP requires card verification for 5,000 connections/mo). Compare unlimited and open-source tunnel alternatives.',
     editorialNote:
-      'Pick Cloudflare Tunnel (`cloudflared`) for unlimited Quick Tunnels (`trycloudflare.com`) or custom-domain HTTPS tunnels without interstitial pages. Choose Tailscale for private WireGuard mesh access (3 users, 100 devices free), Pinggy for zero-install SSH tunnels (60-minute anonymous sessions), zrok/OpenZiti for Apache-2.0 zero-trust sharing, or `bore` for a minimal MIT-licensed Rust TCP tunnel. Last verified Dec 2026.',
+      'Pick Cloudflare Tunnel (`cloudflared`) for unlimited Quick Tunnels (`trycloudflare.com`) or custom-domain HTTPS tunnels without interstitial pages. Choose Tailscale for private WireGuard mesh access (3 users, 100 devices free), Pinggy for zero-install SSH tunnels (60-minute anonymous sessions), zrok/OpenZiti for Apache-2.0 zero-trust sharing, or `bore` for a minimal MIT-licensed Rust TCP tunnel.',
     accentColor: 'grass-green',
     offerSlugs: [
       'cloudflare-tunnels-cloudflared',
@@ -761,7 +761,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Replace GA4 with privacy-first, cookieless analytics: Umami (100K/mo or MIT OSS), Plausible CE (AGPL self-host), Cloudflare & PostHog.',
     heading: 'Free Google Analytics Alternatives (Privacy-First)',
     summary:
-      'Lightweight, cookieless web analytics and product telemetry tools that avoid heavy GA4 scripts and GDPR cookie-banner sprawl. Last verified Dec 2026.',
+      'Lightweight, cookieless web analytics and product telemetry tools that avoid heavy GA4 scripts and GDPR cookie-banner sprawl.',
     editorialNote:
       'Umami Cloud Hobby gives you 100K events/month free on 1 website (6-month retention; NOT 3 sites) or unlimited MIT self-hosting. Plausible Community Edition is free exclusively when self-hosted under AGPL-3.0 (Plausible Cloud has NO permanent free tier — 30-day trial only). Cloudflare Web Analytics covers up to 1,000 sites for $0, and PostHog pairs 1M analytics events/mo with feature flags and replays.',
     accentColor: 'sky-blue',
@@ -792,7 +792,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Compare Lovable Free (5/day, 30/mo) with Bolt.new (1M tokens/mo), bolt.diy (MIT BYOK), Dyad (local OSS), v0 Free & Google AI Studio.',
     heading: 'Free Lovable Alternatives for AI App Building',
     summary:
-      'Compare prompt-to-app builders with honest daily credit caps, open-source BYOK options, and local desktop editors requiring zero credit card. Last verified Dec 2026.',
+      'Compare prompt-to-app builders with honest daily credit caps, open-source BYOK options, and local desktop editors requiring zero credit card.',
     editorialNote:
       'Lovable Free gives 5 daily build credits (max 30/mo) and 20 Cloud credits (no custom domains; badge shown). Bolt.new Free offers 300K tokens/day (1M/mo max) with bolt.host deploys. When you hit credit walls, switch to bolt.diy (MIT, BYOK or local Ollama), Dyad (local projects unlimited, 20 Basic Agent msgs/day), v0 Free ($5 starter + $2/day login credits), or Google AI Studio.',
     accentColor: 'bubblegum-pink',
@@ -825,7 +825,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Replit Starter is non-commercial (1 app, 30-day expiry). Compare GitHub Codespaces (120 core-hrs/mo), StackBlitz, CodeSandbox & AI Studio.',
     heading: 'Free Replit Alternatives for Browser & Cloud IDEs',
     summary:
-      'Replit Starter is strictly non-commercial (1 published app expiring after 30 days unless republished, Free/Lite AI mode). Compare cloud devboxes and browser IDEs with transparent quotas. Last verified Dec 2026.',
+      'Replit Starter is strictly non-commercial (1 published app expiring after 30 days unless republished, Free/Lite AI mode). Compare cloud devboxes and browser IDEs with transparent quotas.',
     editorialNote:
       'GitHub Codespaces gives personal accounts 120 core-hours/month (60 hrs on 2-core) and 15 GB-month storage with no card. StackBlitz runs WebContainers right in your browser (unlimited public projects), CodeSandbox includes 400 cloud VM Devbox credits (~40 hrs/mo), and Google AI Studio handles rapid Gemini-powered app prototyping.',
     accentColor: 'tangerine',
@@ -857,7 +857,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Compare Retool Free (5 users, 500 runs/mo) with open-source internal tool builders: Appsmith, ToolJet, Budibase & Windmill.',
     heading: 'Free Retool Alternatives for Internal Tools',
     summary:
-      'Build admin panels, CRUD dashboards, and approval workflows without per-builder enterprise seat fees using verified free tiers and self-hosted open-source platforms. Last verified Dec 2026.',
+      'Build admin panels, CRUD dashboards, and approval workflows without per-builder enterprise seat fees using verified free tiers and self-hosted open-source platforms.',
     editorialNote:
       'Retool Free caps at 5 total users, 500 workflow runs/mo, and 250 pooled AI credits/mo. For open-source self-hosting, Appsmith (Apache-2.0) allows unlimited users and apps on Community Edition (5 users on Cloud Free), ToolJet covers 2 builders / 50 end users free (AGPL-3.0), Budibase allows up to 20 users self-hosted (5 Cloud Free), and Windmill gives 1,000 Cloud executions/mo or unlimited AGPLv3 self-hosting.',
     accentColor: 'sunshine-yellow',
@@ -889,7 +889,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'ElevenLabs Free is non-commercial + attribution (10K credits/mo). Compare Apache-2.0 Kokoro-82M, GPL-3.0 Piper TTS & Chatterbox/Orpheus.',
     heading: 'Free ElevenLabs Alternatives for Voice & TTS',
     summary:
-      'ElevenLabs Free grants 10,000 credits/mo (~10 min audio) strictly for non-commercial use with attribution. Compare open-weight text-to-speech engines you can self-host freely. Last verified Dec 2026.',
+      'ElevenLabs Free grants 10,000 credits/mo (~10 min audio) strictly for non-commercial use with attribution. Compare open-weight text-to-speech engines you can self-host freely.',
     editorialNote:
       'Choose Kokoro-82M (Apache-2.0, 82M params, runs on CPU or <2 GB VRAM — only download from Hugging Face/GitHub to avoid unofficial lookalike scam domains) for unrestricted commercial local TTS. Piper TTS (OHF-Voice/piper1-gpl) delivers ultra-fast offline synthesis, but note the license shifted from legacy MIT to GPL-3.0-or-later because it embeds espeak-ng. Resemble Chatterbox / Orpheus add expressive MIT/Apache-2.0 open-weight voices.',
     accentColor: 'bubblegum-pink',
@@ -920,7 +920,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Compare Pinecone Starter (2 GB) with Qdrant Cloud, pgvector, Chroma, Weaviate, Meilisearch & Typesense — no credit card required.',
     heading: 'Free Pinecone Alternatives for Vector & Search DBs',
     summary:
-      'Managed serverless vector clusters, PostgreSQL extensions, embedded Python/JS stores, and hybrid search engines for RAG apps at $0. Last verified Dec 2026.',
+      'Managed serverless vector clusters, PostgreSQL extensions, embedded Python/JS stores, and hybrid search engines for RAG apps at $0.',
     editorialNote:
       'Pinecone Starter gives 2 GB storage (5 indexes, 2M write / 1M read units/mo). Qdrant Cloud pairs a forever-free 1 GB RAM / 4 GB disk cluster with Apache-2.0 self-hosting, while pgvector runs inside your existing Postgres database (Supabase/Neon) to avoid a second vendor. Use Chroma (Apache-2.0) for embedded prototyping, Weaviate (BSD-3-Clause) for hybrid OSS, or Meilisearch/Typesense for typo-tolerant search.',
     accentColor: 'grass-green',
@@ -954,7 +954,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'SendGrid retired its permanent free plan. Compare Resend (3K/mo, 100/d), Brevo (300/d, EU), Cloudflare Email Routing & Listmonk.',
     heading: 'Free SendGrid Alternatives for Email & Newsletters',
     summary:
-      'Developer-friendly transactional email APIs, EU-headquartered SMTP relays, free inbound forwarding, and self-hosted newsletter managers with no credit card required. Last verified Dec 2026.',
+      'Developer-friendly transactional email APIs, EU-headquartered SMTP relays, free inbound forwarding, and self-hosted newsletter managers with no credit card required.',
     editorialNote:
       'Pick Resend for React Email templates and clean DX (3,000 emails/mo capped at 100/day, 1 custom domain). Choose EU-headquartered Brevo for 300 emails/day (~9,000/mo, no rollover) and up to 100,000 stored contacts (free forever; account approval required). Pair Cloudflare Email Routing for free inbound domain forwarding (200 rules) and Listmonk (AGPL-3.0) for self-hosted newsletters.',
     accentColor: 'tangerine',
@@ -985,7 +985,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
       'Build interactive maps with zero API keys or billing cards using MapLibre (BSD-3-Clause SDK) and OpenFreeMap free vector tiles.',
     heading: 'Free Google Maps API Alternatives (No API Key)',
     summary:
-      'Google Maps Platform requires a billing account on file even for free usage allowances. Pair open-source MapLibre SDKs with OpenFreeMap public vector tiles for unlimited zero-key maps. Last verified Dec 2026.',
+      'Google Maps Platform requires a billing account on file even for free usage allowances. Pair open-source MapLibre SDKs with OpenFreeMap public vector tiles for unlimited zero-key maps.',
     editorialNote:
       'MapLibre GL JS/Native (BSD-3-Clause) renders smooth hardware-accelerated vector maps in web, iOS, and Android apps with zero account or token. Point its style URL straight at OpenFreeMap (CORS-enabled, no API key, no rate-limit paywall on the public instance, commercial OK) — or self-host your own OpenStreetMap tile stack when scaling past public community infrastructure.',
     accentColor: 'grass-green',
@@ -1648,7 +1648,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Supabase Free (Postgres, 2 projects, 7-day idle pause) vs Firebase Spark (Firestore 1 GiB, 50K reads/day, no card) side by side.',
     heading: 'Supabase vs Firebase — Free Tier Comparison',
     summary:
-      'Open-source relational PostgreSQL vs Google’s NoSQL document backend — compare free quotas, pause policies, and lock-in trade-offs. Last verified Dec 2026.',
+      'Open-source relational PostgreSQL vs Google’s NoSQL document backend — compare free quotas, pause policies, and lock-in trade-offs.',
     leftSlug: 'supabase-free-plan',
     rightSlug: 'firebase-spark-firestore-baas',
     verdict:
@@ -1674,7 +1674,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Vercel Hobby (ToS §4 personal / non-commercial only) vs Netlify Starter (300 pooled credits/mo hard cap, sites pause at zero).',
     heading: 'Vercel vs Netlify — Free Tier Comparison',
     summary:
-      'Two flagship frontend hosts with very different free-tier rules: Vercel Hobby bans commercial traffic under ToS §4, while Netlify pools all usage into 300 monthly credits. Last verified Dec 2026.',
+      'Two flagship frontend hosts with very different free-tier rules: Vercel Hobby bans commercial traffic under ToS §4, while Netlify pools all usage into 300 monthly credits.',
     leftSlug: 'vercel-hobby',
     rightSlug: 'netlify-starter-free-hosting',
     verdict:
@@ -1700,7 +1700,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'n8n Cloud has no forever-free plan (14-day trial only; self-host free). Compare against Zapier Free (100 tasks/mo, two-step Zaps).',
     heading: 'n8n vs Zapier — Free Automation Comparison',
     summary:
-      'A candid look at true $0 automation: Zapier gives you a hosted free tier capped at 100 tasks/mo, whereas n8n Cloud has no free tier—only a 14-day trial and a free self-hosted Community Edition. Last verified Dec 2026.',
+      'A candid look at true $0 automation: Zapier gives you a hosted free tier capped at 100 tasks/mo, whereas n8n Cloud has no free tier—only a 14-day trial and a free self-hosted Community Edition.',
     leftSlug: 'n8n-workflow-automation-self-hosted',
     rightSlug: 'zapier-free-automation-platform',
     verdict:
@@ -1726,7 +1726,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Postman Free became single-user only (1 user) on Mar 1, 2026. Compare against Bruno’s MIT open-source, offline, Git-friendly `.bru` collections.',
     heading: 'Postman vs Bruno — Free API Client Comparison',
     summary:
-      'Effective March 1, 2026, Postman Free covers 1 user only (shared team workspaces require Team at $19/user/mo billed annually), while Bruno keeps Git-first team collaboration free via plain-text repo files. Last verified Dec 2026.',
+      'Effective March 1, 2026, Postman Free covers 1 user only (shared team workspaces require Team at $19/user/mo billed annually), while Bruno keeps Git-first team collaboration free via plain-text repo files.',
     leftSlug: 'postman-free-api-platform',
     rightSlug: 'bruno-git-friendly-api-client',
     verdict:
@@ -1752,7 +1752,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Atlassian Jira Free (10 users, unlimited issues, 2 GB) vs Linear Free (unlimited members, 2 teams, 250 active issues).',
     heading: 'Jira vs Linear — Free Plan Comparison',
     summary:
-      'Enterprise-flexible Scrum boards vs keyboard-first speed: compare exact seat, team, storage, and active-issue ceilings on Jira Free and Linear Free. Last verified Dec 2026.',
+      'Enterprise-flexible Scrum boards vs keyboard-first speed: compare exact seat, team, storage, and active-issue ceilings on Jira Free and Linear Free.',
     leftSlug: 'atlassian-jira-free-plan',
     rightSlug: 'linear-free-issue-tracking',
     verdict:
@@ -1778,7 +1778,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Redis 8 (AGPLv3 / RSALv2 / SSPLv1 tri-license + 30 MB Redis Cloud Free) vs Valkey (Linux Foundation BSD-3-Clause open-source fork).',
     heading: 'Redis vs Valkey — License & Free Tier Comparison',
     summary:
-      'Redis 8 unified its open-source distribution under a tri-license (AGPLv3, RSALv2, or SSPLv1), whereas Valkey remains permissively BSD-3-Clause under the Linux Foundation. Last verified Dec 2026.',
+      'Redis 8 unified its open-source distribution under a tri-license (AGPLv3, RSALv2, or SSPLv1), whereas Valkey remains permissively BSD-3-Clause under the Linux Foundation.',
     leftSlug: 'redis-cloud-free-open-source',
     rightSlug: 'valkey-open-source-in-memory-store',
     verdict:
@@ -1804,7 +1804,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Cursor/Grok Build Free (2K completions, native models only) vs GitHub Copilot Free (2K completions + AI Credits). No card on either.',
     heading: 'Grok Build (Cursor) vs GitHub Copilot — Free Tier',
     summary:
-      'Side-by-side comparison of Cursor (rebranded Grok Build Desktop on Nov 30, 2026) and GitHub Copilot Free — including June 2026 AI Credits metering and IP/training opt-out rules. Last verified Dec 2026.',
+      'Side-by-side comparison of Cursor (rebranded Grok Build Desktop on Nov 30, 2026) and GitHub Copilot Free — including June 2026 AI Credits metering and IP/training opt-out rules.',
     leftSlug: 'cursor-ai-code-editor-free',
     rightSlug: 'github-copilot-free',
     verdict:
@@ -1830,7 +1830,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Grok Build / Cursor Free (2K completions) vs Devin Desktop / Windsurf Free (unlimited Tab & inline edits, light agent quota).',
     heading: 'Grok Build (Cursor) vs Devin Desktop (Windsurf)',
     summary:
-      'Compare two rebranded flagship AI IDEs: Cursor became Grok Build Desktop (Nov 30, 2026) while Windsurf became Devin Desktop (Cognition, Jun 2, 2026). Last verified Dec 2026.',
+      'Compare two rebranded flagship AI IDEs: Cursor became Grok Build Desktop (Nov 30, 2026) while Windsurf became Devin Desktop (Cognition, Jun 2, 2026).',
     leftSlug: 'cursor-ai-code-editor-free',
     rightSlug: 'windsurf-agentic-ide-free',
     verdict:
@@ -1856,7 +1856,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Lovable Free (5 daily / 30 mo credits + 20 Cloud credits) vs Bolt.new Free (300K tokens/day, 1M/mo, bolt.host 10 GB bandwidth).',
     heading: 'Lovable vs Bolt.new — Free AI Builder Comparison',
     summary:
-      'Two leading browser-based full-stack AI app builders compared on daily ceilings, hosting quotas, custom domains, and branding badges. Last verified Dec 2026.',
+      'Two leading browser-based full-stack AI app builders compared on daily ceilings, hosting quotas, custom domains, and branding badges.',
     leftSlug: 'lovable-free',
     rightSlug: 'bolt-new-free',
     verdict:
@@ -1882,7 +1882,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Obsidian (100% free local Markdown, commercial OK) vs Notion Free (unlimited solo pages, 5 MB upload cap, 1K-block team trial).',
     heading: 'Obsidian vs Notion — Free Notes & Wiki Comparison',
     summary:
-      'Local-first plain-text Markdown vaults vs cloud collaborative databases — compare ownership, offline speed, plugins, and team limits. Last verified Dec 2026.',
+      'Local-first plain-text Markdown vaults vs cloud collaborative databases — compare ownership, offline speed, plugins, and team limits.',
     leftSlug: 'obsidian-markdown-knowledge-base',
     rightSlug: 'notion-free-plan',
     verdict:
@@ -1908,7 +1908,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Figma Starter (unlimited drafts, 3 team files) vs Penpot (MPL-2.0 open source, unlimited files, native SVG/CSS Grid & self-hosting).',
     heading: 'Figma vs Penpot — Free UI Design Comparison',
     summary:
-      'Industry-standard proprietary UI prototyping vs open-standards SVG/CSS design with zero per-seat vendor lock-in. Last verified Dec 2026.',
+      'Industry-standard proprietary UI prototyping vs open-standards SVG/CSS design with zero per-seat vendor lock-in.',
     leftSlug: 'figma-starter-plan',
     rightSlug: 'penpot-open-design',
     verdict:
@@ -1934,7 +1934,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Ollama (CLI/daemon runner, easy Docker & Open WebUI) vs LM Studio / Jan.ai (desktop GUI, GGUF/MLX & local OpenAI server).',
     heading: 'Ollama vs LM Studio — Local LLM Runner Comparison',
     summary:
-      'Headless CLI model daemon built for scripting and servers vs polished offline desktop GUIs for GGUF and Apple Silicon MLX models. Last verified Dec 2026.',
+      'Headless CLI model daemon built for scripting and servers vs polished offline desktop GUIs for GGUF and Apple Silicon MLX models.',
     leftSlug: 'ollama-local-models',
     rightSlug: 'lm-studio-jan-ai-local-runners',
     verdict:
@@ -1960,7 +1960,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Appwrite (75K MAUs, 2 GB storage, OSS Docker) vs Supabase Free (Postgres, 500 MB DB, 50K MAUs, 2 projects, 7-day idle pause).',
     heading: 'Appwrite vs Supabase — Free BaaS Comparison',
     summary:
-      'Document-friendly open-source BaaS across 13 function runtimes vs managed PostgreSQL with pgvector and row-level security. Last verified Dec 2026.',
+      'Document-friendly open-source BaaS across 13 function runtimes vs managed PostgreSQL with pgvector and row-level security.',
     leftSlug: 'appwrite-cloud-open-source-baas',
     rightSlug: 'supabase-free-plan',
     verdict:
@@ -1986,7 +1986,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Gemini API (1M+ context, multimodal) vs GroqCloud (ultra-fast LPU inference, 1K–14.4K RPD, open weights). No card on either.',
     heading: 'Google AI Studio vs Groq — Free LLM API Comparison',
     summary:
-      'Long-context multimodal Gemini models directly from Google vs ultra-low-latency LPU inference on open-weight Llama, Qwen, and Gemma models. Last verified Dec 2026.',
+      'Long-context multimodal Gemini models directly from Google vs ultra-low-latency LPU inference on open-weight Llama, Qwen, and Gemma models.',
     leftSlug: 'google-ai-studio-gemini-free',
     rightSlug: 'groq-cloud-free-tier',
     verdict:
@@ -2012,7 +2012,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Cline (Apache-2.0 VS Code agent with Plan/Act & MCP) vs Aider (Apache-2.0 terminal Git-native pair programmer). Both BYOK.',
     heading: 'Cline vs Aider — Open-Source Coding Agent Comparison',
     summary:
-      'Two flagship Apache-2.0 coding agents that let you pair bring-your-own free LLM APIs or local Ollama models with human-in-the-loop control. Last verified Dec 2026.',
+      'Two flagship Apache-2.0 coding agents that let you pair bring-your-own free LLM APIs or local Ollama models with human-in-the-loop control.',
     leftSlug: 'cline-open-source-ide-coding-agent',
     rightSlug: 'aider-terminal-ai-pair-programmer',
     verdict:
@@ -2038,7 +2038,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Both require a credit card (card=required). Compare R2 (10 GB ongoing, $0 egress) vs AWS S3 (5 GB 12-month trial, 20K GET / 2K PUT).',
     heading: 'Cloudflare R2 vs AWS S3 — Free Storage Comparison',
     summary:
-      'S3-compatible object storage compared honestly: BOTH Cloudflare R2 and Amazon S3 carry `card_required = required`, and S3’s 5 GB tier expires after 12 months. Last verified Dec 2026.',
+      'S3-compatible object storage compared honestly: BOTH Cloudflare R2 and Amazon S3 carry `card_required = required`, and S3’s 5 GB tier expires after 12 months.',
     leftSlug: 'cloudflare-r2-zero-egress-storage',
     rightSlug: 'aws-s3-cloud-storage-free',
     verdict:
@@ -2064,7 +2064,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Render (750 hrs/mo ongoing, 15m idle sleep, 100 GB static) vs Railway ($5 one-time starter credit). No card on either.',
     heading: 'Render vs Railway — Free Backend Hosting Comparison',
     summary:
-      'Recurring free instance hours with idle sleep vs instant Postgres/Redis/Docker provisioning backed by a one-time starter credit. Last verified Dec 2026.',
+      'Recurring free instance hours with idle sleep vs instant Postgres/Redis/Docker provisioning backed by a one-time starter credit.',
     leftSlug: 'render-free-web-services-static',
     rightSlug: 'railway-backend-databases-trial',
     verdict:
@@ -2090,7 +2090,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare GitHub Free (2,000 Actions min/mo, unlimited public CI) vs GitLab Free (400 CI min/mo, 5 users/namespace, built-in registry).',
     heading: 'GitHub vs GitLab — Free DevOps Comparison',
     summary:
-      'Compare private CI/CD minutes, team seat limits, container registries, and self-hosting freedom across the two biggest Git platforms. Last verified Dec 2026.',
+      'Compare private CI/CD minutes, team seat limits, container registries, and self-hosting freedom across the two biggest Git platforms.',
     leftSlug: 'github-free',
     rightSlug: 'gitlab-free-tier-devops',
     verdict:
@@ -2116,7 +2116,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare MongoDB Atlas M0 (512 MB free forever managed, no card) vs PostgreSQL (open-source RDBMS, JSONB, ACID, self-host/PaaS ready).',
     heading: 'MongoDB Atlas vs PostgreSQL — Free Database Guide',
     summary:
-      'Managed forever-free document cloud vs the world’s standard open-source relational engine with native JSONB and vector extensions. Last verified Dec 2026.',
+      'Managed forever-free document cloud vs the world’s standard open-source relational engine with native JSONB and vector extensions.',
     leftSlug: 'mongodb-atlas-free-forever-m0',
     rightSlug: 'postgresql-open-source-rdbms',
     verdict:
@@ -2142,7 +2142,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Umami Cloud Free (100K events/mo, 1 site, MIT OSS) vs Plausible (NO free Cloud — 30d trial only; AGPL-3.0 self-host CE).',
     heading: 'Umami vs Plausible — Privacy Analytics Comparison',
     summary:
-      'Crucial free-tier difference: Umami offers both a free hosted Hobby cloud AND MIT self-hosting, while Plausible Cloud has NO permanent free tier. Last verified Dec 2026.',
+      'Crucial free-tier difference: Umami offers both a free hosted Hobby cloud AND MIT self-hosting, while Plausible Cloud has NO permanent free tier.',
     leftSlug: 'umami-analytics-cloud-oss',
     rightSlug: 'plausible-community-edition',
     verdict:
@@ -2168,7 +2168,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
       'Compare Resend Free (3K/mo capped at 100/day, 1 domain) vs Brevo Free (300/day ~9K/mo, 100K contacts, EU-headquartered, SMTP & API).',
     heading: 'Resend vs Brevo — Free Email API Comparison',
     summary:
-      'Developer-first React Email API vs EU-headquartered high-volume SMTP/REST relay with marketing contacts included. Last verified Dec 2026.',
+      'Developer-first React Email API vs EU-headquartered high-volume SMTP/REST relay with marketing contacts included.',
     leftSlug: 'resend-free-tier',
     rightSlug: 'brevo-free-email',
     verdict:
@@ -2609,7 +2609,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Build a retrieval-augmented generation (RAG) chatbot for $0 using Gemini API, OpenRouter, pgvector, Upstash Redis, Cloudflare Pages, and PostHog.',
     heading: '$0 RAG Chatbot Stack',
     summary:
-      'Focused on document retrieval, vector indexing, semantic caching, and chat hosting—distinct from our tool-calling AI Agent + MCP stack. All 6 layers require no credit card. Last verified Dec 2026.',
+      'Focused on document retrieval, vector indexing, semantic caching, and chat hosting—distinct from our tool-calling AI Agent + MCP stack. All 6 layers require no credit card.',
     audience: 'AI engineers, full-stack builders & RAG app prototypes',
     accentColor: 'bubblegum-pink',
     layers: [
@@ -2640,7 +2640,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Deploy MongoDB, Express, React, and Node.js for $0 using MongoDB Atlas M0, Render (15m idle sleep noted), Cloudflare Pages, and Hoppscotch.',
     heading: '$0 MERN Stack Blueprint',
     summary:
-      'Classic MongoDB + Express + React + Node.js setup built for students, bootcamps, and portfolio APIs with zero credit card required. Note Render’s 15-minute idle spin-down and Atlas M0’s 30-day inactivity pause. Last verified Dec 2026.',
+      'Classic MongoDB + Express + React + Node.js setup built for students, bootcamps, and portfolio APIs with zero credit card required. Note Render’s 15-minute idle spin-down and Atlas M0’s 30-day inactivity pause.',
     audience: 'CS students, bootcamp graduates & full-stack JavaScript developers',
     accentColor: 'grass-green',
     layers: [
@@ -2669,7 +2669,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Build and deploy a Python FastAPI backend for $0 using Render, Neon Postgres, Upstash Redis, GroqCloud, Bruno, and Sentry.',
     heading: '$0 Python FastAPI Backend Stack',
     summary:
-      'Production-ready Python API blueprint combining serverless Postgres, Redis caching, ultra-fast LLM inference, Git-friendly API testing, and error monitoring with zero card friction. Last verified Dec 2026.',
+      'Production-ready Python API blueprint combining serverless Postgres, Redis caching, ultra-fast LLM inference, Git-friendly API testing, and error monitoring with zero card friction.',
     audience: 'Python engineers, backend developers & AI API builders',
     accentColor: 'sky-blue',
     layers: [
@@ -2700,7 +2700,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Build a blazing-fast developer portfolio for $0 using Astro, GitHub Pages, Tally unlimited forms, and Excalidraw diagrams.',
     heading: '$0 Developer Portfolio Website Stack',
     summary:
-      'Zero-runtime static HTML, free global hosting, unlimited contact-form submissions, and crisp architecture diagrams for case studies—no backend server or card required. Last verified Dec 2026.',
+      'Zero-runtime static HTML, free global hosting, unlimited contact-form submissions, and crisp architecture diagrams for case studies—no backend server or card required.',
     audience: 'Developers, designers, students & job seekers',
     accentColor: 'sunshine-yellow',
     layers: [
@@ -2729,7 +2729,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Start shipping real web apps with 0/6 credit-card-required services: GitHub CLI, Cloudflare Pages, Supabase, GroqCloud, Resend, and PostHog.',
     heading: '$0 No-Credit-Card Beginner Stack (0/6 Card Required)',
     summary:
-      'Every single layer in this starter stack is verified `card_required = not_required` in FreeStack’s catalog—no debit card, virtual card, or surprise billing risk required to launch your first real app. Last verified Dec 2026.',
+      'Every single layer in this starter stack is verified `card_required = not_required` in FreeStack’s catalog—no debit card, virtual card, or surprise billing risk required to launch your first real app.',
     audience: 'Students, first-time builders & developers without international credit cards',
     accentColor: 'grass-green',
     layers: [
@@ -2760,7 +2760,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Build AI workflow automations for $0 using self-hosted n8n, Activepieces, Cloudflare Tunnel, GroqCloud, and NocoDB. Hardware/VPS note included.',
     heading: '$0 AI Automation Stack (Self-Hosted)',
     summary:
-      'Replace per-task automation bills with self-hosted visual workflows, fast LLM routing, spreadsheet databases, and secure webhook tunneling. Note: self-hosting n8n, Activepieces, and NocoDB requires your own always-on hardware or a VPS (n8n Cloud has no free tier—only a 14-day trial). Last verified Dec 2026.',
+      'Replace per-task automation bills with self-hosted visual workflows, fast LLM routing, spreadsheet databases, and secure webhook tunneling. Note: self-hosting n8n, Activepieces, and NocoDB requires your own always-on hardware or a VPS (n8n Cloud has no free tier—only a 14-day trial).',
     audience: 'Automation builders, ops engineers & indie founders',
     accentColor: 'tangerine',
     layers: [
@@ -2790,7 +2790,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Ship full-stack commercial apps for $0 using OpenCode Zen, Cline, Gemini API, Supabase, and Cloudflare Pages — deliberately avoiding Vercel Hobby ToS §4 limits.',
     heading: '$0 Vibe Coding Stack (No Vercel Hobby Trap)',
     summary:
-      'A complete AI-assisted coding-to-deployment stack with zero credit card required and zero Vercel Hobby Terms of Service §4 non-commercial trap—Cloudflare Pages allows commercial launches out of the box. Last verified Dec 2026.',
+      'A complete AI-assisted coding-to-deployment stack with zero credit card required and zero Vercel Hobby Terms of Service §4 non-commercial trap—Cloudflare Pages allows commercial launches out of the box.',
     audience: 'Solo builders, indie hackers & rapid AI-assisted prototypers',
     accentColor: 'bubblegum-pink',
     layers: [
@@ -2825,7 +2825,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Build GDPR-conscious apps for $0 with Mistral Vibe, Umami, Brevo, Penpot, Keycloak & Docmost — EU residency & self-host notes included.',
     heading: '$0 EU & GDPR-Friendly SaaS Stack',
     summary:
-      'European-built tools and self-hostable open-source building blocks designed to minimize US SaaS transfers and keep cookies out of your stack — zero credit card required across all 6 listings. Last verified Dec 2026.',
+      'European-built tools and self-hostable open-source building blocks designed to minimize US SaaS transfers and keep cookies out of your stack — zero credit card required across all 6 listings.',
     audience: 'EU founders, privacy-focused teams & GDPR-conscious SaaS builders',
     accentColor: 'grass-green',
     layers: [
@@ -2856,7 +2856,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Turn any Linux VPS into a private PaaS for $0 software fees with Coolify, Dokploy, Valkey, Uptime Kuma & Cloudflare Zero Trust.',
     heading: '$0 Self-Hosted PaaS Stack',
     summary:
-      'Run unlimited apps, Compose stacks, caching, and status pages with zero SaaS seat licensing. Note: requires your own Linux VPS or homelab hardware, and Cloudflare Zero Trust billing/card status is unconfirmed in catalog metadata. Last verified Dec 2026.',
+      'Run unlimited apps, Compose stacks, caching, and status pages with zero SaaS seat licensing. Note: requires your own Linux VPS or homelab hardware, and Cloudflare Zero Trust billing/card status is unconfirmed in catalog metadata.',
     audience: 'Self-hosters, indie founders & DevOps engineers owning a VPS',
     accentColor: 'sky-blue',
     layers: [
@@ -2886,7 +2886,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Train, track, and query ML experiments for $0 with Colab, Kaggle GPUs/TPUs, Hugging Face, DuckDB, MLflow & W&B Academic (students).',
     heading: '$0 Data Science & ML Stack',
     summary:
-      'Zero-card notebooks, free weekly T4 GPUs and TPUs, in-process SQL analytics, open-source experiment tracking, and academic team sweeps. Last verified Dec 2026.',
+      'Zero-card notebooks, free weekly T4 GPUs and TPUs, in-process SQL analytics, open-source experiment tracking, and academic team sweeps.',
     audience: 'Data scientists, ML engineers & university researchers',
     accentColor: 'bubblegum-pink',
     layers: [
@@ -2917,7 +2917,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Ship iOS & Android apps for $0 using Expo EAS, Flutter SDK, Supabase, Codemagic (500 min/mo), Sentry & PostHog — no card required.',
     heading: '$0 Mobile App Stack',
     summary:
-      'A complete zero-card blueprint for building, signing, deploying, and monitoring cross-platform mobile apps with zero commercial trap. Last verified Dec 2026.',
+      'A complete zero-card blueprint for building, signing, deploying, and monitoring cross-platform mobile apps with zero commercial trap.',
     audience: 'Mobile developers, indie app makers & Flutter/React Native teams',
     accentColor: 'tangerine',
     layers: [
@@ -2948,7 +2948,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Run client ops for $0 with Cal.com, Tally unlimited forms, Plane (12 users), Docmost wiki, Penpot & Uptime Kuma. Zero card required.',
     heading: '$0 Freelancer & Agency Stack',
     summary:
-      'Replace bloated SaaS ops bills for booking calls, client intake, sprint tracking, wikis, design reviews, and site uptime monitoring — all no-card. Last verified Dec 2026.',
+      'Replace bloated SaaS ops bills for booking calls, client intake, sprint tracking, wikis, design reviews, and site uptime monitoring — all no-card.',
     audience: 'Freelancers, solo consultants & boutique dev/design studios',
     accentColor: 'sunshine-yellow',
     layers: [
@@ -2979,7 +2979,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
       'Host, document, and monitor open-source projects for $0 using GitHub Free, Docusaurus, Cloudflare Pages, Umami & Sentry.',
     heading: '$0 Open-Source Maintainer Stack',
     summary:
-      'Everything an open-source repo needs — unlimited public CI minutes, versioned docs, global CDN bandwidth, cookieless analytics, and error reporting at $0 with zero credit card. Last verified Dec 2026.',
+      'Everything an open-source repo needs — unlimited public CI minutes, versioned docs, global CDN bandwidth, cookieless analytics, and error reporting at $0 with zero credit card.',
     audience: 'Open-source maintainers, library authors & community teams',
     accentColor: 'daylight',
     layers: [

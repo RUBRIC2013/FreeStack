@@ -9,7 +9,6 @@ import {
 } from 'lucide-react';
 import type { Offer } from '../../types/resource';
 import {
-  formatDate,
   formatLearningDifficulty,
   formatLearningFormat,
   formatVerificationStatus,
@@ -133,8 +132,6 @@ export const LearningCard = memo(function LearningCard({
               <AlertCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-midnight-mouth shrink-0" aria-hidden="true" />
             )}
             <span className="shrink-0">{formatVerificationStatus(offer.verification.status)}</span>
-            <span aria-hidden="true" className="shrink-0">·</span>
-            <span className="truncate">{formatDate(offer.verification.last_verified_at)}</span>
           </div>
 
           <h3

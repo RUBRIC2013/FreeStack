@@ -997,11 +997,6 @@ export function AlternativesPage({ slug, onNavigate, onBack }: AlternativesPageP
                       <CheckCircle2 className="w-3 h-3" aria-hidden="true" />
                       {offer.verification.status.replace(/_/g, ' ')}
                     </span>
-                    {offer.verification.last_verified_at && (
-                      <span className="text-ink/60 font-[var(--font-inter)] font-medium">
-                        Checked {offer.verification.last_verified_at}
-                      </span>
-                    )}
                   </div>
 
                   <div className="bg-paper rounded-[10px] px-3 py-1.5 text-[11.5px] sm:text-[12px] font-[var(--font-inter)] text-midnight-mouth">

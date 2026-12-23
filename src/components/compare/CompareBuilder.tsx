@@ -945,20 +945,6 @@ export function CompareBuilder({
         render: (a) => boolBadge(a.flags.openSource),
       },
       {
-        id: 'verified',
-        label: 'Last verified',
-        compareDiff: false,
-        diffKey: (a) => `${a.lastVerifiedAt ?? ''}|${a.verificationStatus}`,
-        render: (a) => (
-          <span className="tabular-nums">
-            {a.lastVerifiedAt ?? 'Date unknown'}{' '}
-            <span className="text-ink/65 capitalize">
-              ({a.verificationStatus.replace(/_/g, ' ')})
-            </span>
-          </span>
-        ),
-      },
-      {
         id: 'links',
         label: 'Links',
         compareDiff: false,
