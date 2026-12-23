@@ -151,7 +151,7 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
   {
     href: '/compare',
     count: `${COMPARISON_HUBS_COUNT} guides`,
-    title: 'Free Tier Comparisons',
+    title: 'Compare Free Tier',
     description: 'Side-by-side free limits, usage quotas, and credit card rules.',
     cta: 'Compare free tiers',
     iconKey: 'compare',
