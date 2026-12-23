@@ -495,3 +495,51 @@ export function CuratedStackSticker({
       );
   }
 }
+
+export type DecisionHubKey = 'alternatives' | 'compare' | 'stacks';
+
+export function DecisionHubSticker({
+  hubKey,
+  className = 'w-7 h-7 sm:w-8 sm:h-8',
+}: {
+  hubKey: DecisionHubKey;
+  className?: string;
+}) {
+  switch (hubKey) {
+    case 'alternatives':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <rect x="8" y="8" width="48" height="48" rx="15" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <path d="M19 25C22 18 30 15 38 18C41 19 43 21 45 24" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
+          <path d="M40 16L45.5 24.5L36 26" fill="#62d962" stroke="#101014" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M45 39C42 46 34 49 26 46C23 45 21 43 19 40" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
+          <path d="M24 48L18.5 39.5L28 38" fill="#ff8cbc" stroke="#101014" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="32" cy="32" r="4.5" fill="#ffe359" stroke="#101014" strokeWidth="3" />
+        </svg>
+      );
+    case 'compare':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <path d="M32 14V50" stroke="#101014" strokeWidth="4.5" strokeLinecap="round" />
+          <path d="M21 50H43" stroke="#101014" strokeWidth="4.5" strokeLinecap="round" />
+          <path d="M14 23L50 18" stroke="#101014" strokeWidth="4.5" strokeLinecap="round" />
+          <circle cx="17" cy="34" r="10" fill="#59acff" stroke="#101014" strokeWidth="4" />
+          <path d="M17 23V24" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="47" cy="29" r="10" fill="#ff8cbc" stroke="#101014" strokeWidth="4" />
+          <path d="M47 18V19" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="32" cy="18" r="6" fill="#ffe359" stroke="#101014" strokeWidth="4" />
+        </svg>
+      );
+    case 'stacks':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <rect x="9" y="40" width="46" height="14" rx="7" fill="#62d962" stroke="#101014" strokeWidth="4" />
+          <rect x="13" y="25" width="38" height="14" rx="7" fill="#ff8cbc" stroke="#101014" strokeWidth="4" />
+          <rect x="18" y="10" width="28" height="14" rx="7" fill="#59acff" stroke="#101014" strokeWidth="4" />
+          <circle cx="27" cy="17" r="2.2" fill="#ffffff" />
+          <circle cx="37" cy="17" r="2.2" fill="#ffffff" />
+          <circle cx="47" cy="47" r="2.4" fill="#ffe359" stroke="#101014" strokeWidth="2" />
+        </svg>
+      );
+  }
+}

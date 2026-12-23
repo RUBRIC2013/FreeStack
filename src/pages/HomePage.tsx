@@ -1,5 +1,5 @@
 import React, { useCallback, useMemo, useRef, useState } from 'react';
-import { ArrowLeftRight, ArrowRight, ArrowUpRight, ChevronDown, Layers, RefreshCw } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-react';
 import type { CategoryColorToken } from '../types/resource';
 import {
   CATEGORIES,
@@ -27,6 +27,7 @@ import { LearningCard } from '../components/offers/LearningCard';
 import { CategoryTile } from '../components/categories/CategoryTile';
 import {
   CuratedStackSticker,
+  DecisionHubSticker,
   getCategoryBgClass,
   HeroBoltSticker,
   HeroHeartSticker,
@@ -133,7 +134,7 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
     description: 'Open-source and free replacements for popular paid developer tools.',
     cta: 'Browse alternatives',
     iconKey: 'alternatives',
-    iconBg: 'bg-sky-blue/35',
+    iconBg: 'bg-sky-blue',
     logos: [
       '/logos/model-claude.svg',
       '/logos/brand-cursor.svg',
@@ -154,7 +155,7 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
     description: 'Side-by-side free limits, usage quotas, and credit card rules.',
     cta: 'Compare free tiers',
     iconKey: 'compare',
-    iconBg: 'bg-grass-green/40',
+    iconBg: 'bg-grass-green',
     logos: [
       '/logos/supabase.svg',
       '/logos/brand-firebase.svg',
@@ -175,7 +176,7 @@ const HOME_DECISION_HUBS: ReadonlyArray<{
     description: 'Ready-made zero-cost tool stacks for building complete projects.',
     cta: 'Explore stacks',
     iconKey: 'stacks',
-    iconBg: 'bg-sunshine-yellow/70',
+    iconBg: 'bg-sunshine-yellow',
     logos: [
       '/logos/cloudflare.svg',
       '/logos/resend.svg',
@@ -369,26 +370,22 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 sm:gap-4">
-            {HOME_DECISION_HUBS.map((hub) => {
-              const HubIcon =
-                hub.iconKey === 'alternatives'
-                  ? RefreshCw
-                  : hub.iconKey === 'compare'
-                    ? ArrowLeftRight
-                    : Layers;
-              return (
+            {HOME_DECISION_HUBS.map((hub) => (
                 <article
                   key={hub.href}
-                  className="bg-paper rounded-[16px] sm:rounded-[20px] border border-midnight-mouth/10 hover:border-midnight-mouth/25 p-4 sm:p-5 flex flex-col justify-between h-full gap-4 spring-card"
+                  className="group bg-paper rounded-[16px] sm:rounded-[20px] border border-midnight-mouth/10 hover:border-midnight-mouth/25 p-4 sm:p-5 flex flex-col justify-between h-full gap-4 spring-card"
                 >
                   <div className="flex flex-col gap-2.5">
                     <div className="flex items-start justify-between gap-2">
-                      <div className="flex items-start gap-2.5 min-w-0">
+                      <div className="flex items-start gap-2.5 sm:gap-3 min-w-0">
                         <span
-                          className={`${hub.iconBg} w-9 h-9 sm:w-10 sm:h-10 rounded-[11px] sm:rounded-[12px] inline-flex items-center justify-center shrink-0 text-midnight-mouth`}
+                          className={`${hub.iconBg} w-10 h-10 sm:w-12 sm:h-12 rounded-[11px] sm:rounded-[14px] inline-flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:-rotate-3 group-hover:scale-105`}
                           aria-hidden="true"
                         >
-                          <HubIcon className="w-4.5 h-4.5 sm:w-5 sm:h-5" />
+                          <DecisionHubSticker
+                            hubKey={hub.iconKey}
+                            className="w-7 h-7 sm:w-8 sm:h-8"
+                          />
                         </span>
                         <div className="min-w-0 flex flex-col gap-0.5">
                           <h3 className="font-[var(--font-wallop)] font-extrabold text-[16.5px] sm:text-[18.5px] leading-[1.18] tracking-[-0.02em] text-midnight-mouth">
@@ -475,8 +472,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     </a>
                   </div>
                 </article>
-              );
-            })}
+            ))}
           </div>
         </div>
       </section>
