@@ -11,10 +11,15 @@
  * declares indexable are ever submitted (`needs_review` offers are excluded
  * from the sitemap and therefore never submitted here). Priority order is:
  *
- *   1. Hub pages  — home, /collections, /categories, /learning, /students, …
- *   2. Offer pages — sorted by the catalog's own popularity ranking
+ *   1. Home, then hub indexes + report/badge/methodology/for-providers/changelog
+ *   2. Collection detail pages (/collections/<slug>)
+ *   3. Stack detail pages (/stacks/<slug>) — link-magnet pages
+ *   4. Alternatives detail pages, then comparison detail pages
+ *   5. Category page 1s (/category/<slug>)
+ *   6. Offer pages — sorted by the catalog's own popularity ranking
  *      (src/lib/filters/popularityRankings.ts, the same comparator the UI uses)
- *   3. Any remaining sitemap URL, in sitemap order.
+ *   7. Paginated category pages (/category/<slug>/page/<n>), page order
+ *   8. Any remaining sitemap URL, alphabetically.
  *
  * Every URL is validated before submission (HTTP 200, no `noindex`, self
  * canonical) so a redirect or a de-indexed page can never burn a quota slot.
@@ -85,15 +90,45 @@ async function collectSitemapUrls(): Promise<string[]> {
   return urls;
 }
 
-/** Lower sorts first: home, then hubs, then collections, then category pages, then the rest. */
+/**
+ * Submission-priority tier for non-offer URLs (lower sorts first).
+ * Most important first: home, hub indexes, collections, stacks,
+ * alternatives/comparisons, category page 1s; paginated listings and
+ * everything else last. Offer pages are tiered separately by popularity.
+ */
 function hubRank(url: string): number {
   const pathname = url.slice(ORIGIN.length) || '/';
   if (pathname === '/') return 0;
-  if (['/collections', '/categories', '/learning', '/students', '/about', '/explore'].includes(pathname)) return 1;
+  if (
+    [
+      '/collections',
+      '/categories',
+      '/learning',
+      '/students',
+      '/stacks',
+      '/alternatives',
+      '/compare',
+      '/reports/free-tier-state-2026',
+      '/badge',
+      '/methodology',
+      '/about',
+      '/for-providers',
+      '/changelog',
+    ].includes(pathname)
+  )
+    return 1;
   if (pathname.startsWith('/collections/')) return 2;
-  if (pathname.startsWith('/category/') && !/\/page\/\d+$/.test(pathname)) return 3;
-  if (/\/page\/\d+$/.test(pathname)) return 4;
-  return 5;
+  if (pathname.startsWith('/stacks/')) return 3;
+  if (pathname.startsWith('/alternatives/')) return 4;
+  if (pathname.startsWith('/compare/')) return 5;
+  if (pathname.startsWith('/category/') && !/\/page\/\d+$/.test(pathname)) return 6;
+  if (/\/page\/\d+$/.test(pathname)) return 7;
+  return 8;
+}
+
+function pageNumberOf(url: string): number {
+  const match = /\/page\/(\d+)$/.exec(url);
+  return match ? Number(match[1]) : 0;
 }
 
 /**
@@ -109,14 +144,17 @@ function buildPriorityOrder(sitemapUrls: string[]): string[] {
 
   const hubs: string[] = [];
   const offers: string[] = [];
+  const paginated: string[] = [];
   const rest: string[] = [];
 
   for (const url of sitemapUrls) {
     const offer = offerByUrl.get(url);
     if (offer) offers.push(url);
-    // Only home/hubs/collections/unpaginated category pages outrank offers;
-    // paginated listings and legal pages wait until every offer is submitted.
-    else if (hubRank(url) <= 3) hubs.push(url);
+    // Tiers 0-6 (home, hubs, collections, stacks, alternatives, comparisons,
+    // category page 1s) outrank offers; paginated listings (tier 7) and the
+    // remaining pages (tier 8) wait until every offer is submitted.
+    else if (hubRank(url) <= 6) hubs.push(url);
+    else if (hubRank(url) === 7) paginated.push(url);
     else rest.push(url);
   }
 
@@ -127,8 +165,14 @@ function buildPriorityOrder(sitemapUrls: string[]): string[] {
     if (!left || !right) return a.localeCompare(b);
     return compareOffersByPopularity(left, right);
   });
+  paginated.sort(
+    (a, b) =>
+      a.replace(/\/page\/\d+$/, '').localeCompare(b.replace(/\/page\/\d+$/, '')) ||
+      pageNumberOf(a) - pageNumberOf(b),
+  );
+  rest.sort((a, b) => a.localeCompare(b));
 
-  return [...hubs, ...offers, ...rest];
+  return [...hubs, ...offers, ...paginated, ...rest];
 }
 
 function readSubmitted(statePath: string): Set<string> {
