@@ -38,7 +38,7 @@
 - **Agent-Ready Discovery Suite (`Dec 19`)**: Published machine-readable agent discovery on thefreestack.com — [Content Signals](https://contentsignals.org) in `robots.txt` (`ai-train=no, search=yes, ai-input=yes`), Markdown content negotiation for agents sending `Accept: text/markdown`, an [RFC 9727](https://www.rfc-editor.org/rfc/rfc9727) API catalog with an OpenAPI description and `Link` discovery headers, [`/auth.md`](https://thefreestack.com/auth.md) (anonymous access, no registration), an MCP Server Card for the public search endpoint, and an Agent Skills discovery index. Every published endpoint is public and needs no account.
 - **Changelog + RSS feed**: [`/changelog`](https://thefreestack.com/changelog) lists the most recently verified listings by verification date (bulk re-verification collapsed into one honest summary), with an [`/changelog.xml`](https://thefreestack.com/changelog.xml) RSS 2.0 feed.
 - **New decision hubs**: [`/alternatives`](https://thefreestack.com/alternatives) (free replacements for paid tools), [`/compare`](https://thefreestack.com/compare) (head-to-head free-tier verdicts), [`/stacks`](https://thefreestack.com/stacks) (`$0` starter blueprints), [`/reports/free-tier-state-2026`](https://thefreestack.com/reports/free-tier-state-2026), plus [`/badge`](https://thefreestack.com/badge) (embed badges) and [`/submit`](https://thefreestack.com/submit).
-- **Catalog audit**: **`8,327` of `8,525` (`97.7%`)** listings live-verified against official HTTPS sources with quoted evidence claims; **`198`** WAF/bot-protected or self-submitted entries honestly flagged `needs_review` instead of faking verification; **`0`** time-limited trial-only listings; **`8,479` (`99.6%`)** explicitly no-credit-card.
+- **Catalog audit**: **`8,327` of `8,525` (`97.7%`)** listings live-verified against official HTTPS sources with quoted evidence claims; **`198`** WAF/bot-protected or self-submitted entries honestly flagged `needs_review` instead of faking verification; **`0`** time-limited trial-only listings; **`8,479` (`99.5%`)** explicitly no-credit-card.
 - **Security & compliance**: automated **CI**, **CodeQL** static analysis, **Gitleaks** secret scanning and scheduled link checks; strict hash-based CSP with zero `unsafe-inline` scripts; third-party logos explicitly excluded from the AGPL-3.0 license with a 48-hour brand-owner removal policy ([`TRADEMARKS.md`](./TRADEMARKS.md)).
 
 ---
@@ -180,7 +180,7 @@ curl -s "https://thefreestack.com/.well-known/ai-catalog.json"
 # Fetch AI-friendly plain-text directory index for LLM context
 curl -s "https://thefreestack.com/llms.txt"
 
-# Fetch the full catalog dataset (JSON array of 8,525 offers)
+# Fetch the catalog card projection (JSON array of 8,525 offers; descriptions truncated, evidence arrays empty)
 curl -s "https://thefreestack.com/_data/catalog-index.json"
 ```
 
@@ -195,7 +195,7 @@ console.log(`FreeStack indexes ${catalog.entries[0].data.counts.offers} free too
 | :--- | :--- |
 | `GET /api/health` | Live catalog readiness JSON with total offer (`8,525`) and category (`11`) counts |
 | `GET /api/quality-report` | Live verification breakdown (`8,327` verified, `198` needs_review, `0` unverified) & claim coverage |
-| `GET /_data/catalog-index.json` | The complete machine-readable catalog dataset |
+| `GET /_data/catalog-index.json` | Card projection of the catalog (descriptions truncated, evidence arrays empty) |
 | `GET /llms.txt` & `GET /llms-full.txt` | AI-friendly plain-text catalog index and curated stack summaries for LLM agents & AI search |
 | `GET /.well-known/ai-catalog.json` | Machine-readable JSON catalog manifest for AI harnesses and crawlers |
 | `GET /.well-known/ard.json` | CORS-enabled Agent Registry Discovery manifest (`Access-Control-Allow-Origin: *`) |
