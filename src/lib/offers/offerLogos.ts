@@ -1103,6 +1103,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'conductor-local-mcp': '/logos/conductor.svg',
   'ax-engine-sglang-replay': '/logos/ax-engine-sglang.png',
   'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
+  'supaseo-mcp': '/logos/supaseo-mcp.svg',
 };
 
 const PROVIDER_FALLBACKS: Array<[RegExp, string]> = [
