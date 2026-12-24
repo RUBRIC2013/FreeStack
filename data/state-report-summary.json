@@ -1,26 +1,26 @@
 {
-  "totalOffers": 8516,
-  "verifiedCount": 8320,
-  "needsReviewCount": 196,
+  "totalOffers": 8522,
+  "verifiedCount": 8325,
+  "needsReviewCount": 197,
   "cardRequiredCounts": {
-    "not_required": 8477,
+    "not_required": 8478,
     "required": 27,
-    "unknown": 12
+    "unknown": 17
   },
   "phoneCounts": {
     "not_required": 0,
     "required": 2,
-    "unknown": 8514
+    "unknown": 8520
   },
   "kycCounts": {
     "not_required": 0,
     "required": 8,
-    "unknown": 8508
+    "unknown": 8514
   },
   "evidenceTypeCounts": {
-    "pricing_doc": 187,
-    "docs": 1032,
-    "github_repo": 7243,
+    "pricing_doc": 188,
+    "docs": 1033,
+    "github_repo": 7247,
     "other": 54
   },
   "llmStats": {
@@ -69,18 +69,18 @@
     {
       "slug": "mcp",
       "name": "MCP",
-      "total": 5004,
-      "verified": 5004,
+      "total": 5005,
+      "verified": 5005,
       "needsReview": 0,
       "noCard": 5004
     },
     {
       "slug": "apis-integrations",
       "name": "APIs",
-      "total": 2429,
+      "total": 2430,
       "verified": 2234,
-      "needsReview": 195,
-      "noCard": 2428
+      "needsReview": 196,
+      "noCard": 2429
     },
     {
       "slug": "design-creative",
@@ -109,16 +109,16 @@
     {
       "slug": "developer-tools",
       "name": "Developer Tools",
-      "total": 141,
-      "verified": 141,
+      "total": 144,
+      "verified": 144,
       "needsReview": 0,
       "noCard": 131
     },
     {
       "slug": "learning",
       "name": "Learning & Study Materials",
-      "total": 119,
-      "verified": 119,
+      "total": 120,
+      "verified": 120,
       "needsReview": 0,
       "noCard": 119
     },
@@ -147,5 +147,5 @@
       "noCard": 133
     }
   ],
-  "latestVerifiedAt": "2026-12-23"
+  "latestVerifiedAt": "2026-12-24"
 }

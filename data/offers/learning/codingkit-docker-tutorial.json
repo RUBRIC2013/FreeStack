@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "codingkit-docker-tutorial",
+    "name": "CodingKit Docker Tutorial",
+    "slug": "codingkit-docker-tutorial",
+    "provider": "CodingKit",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "learning",
+    "subcategory": "Cloud, DevOps, Linux & Security Training",
+    "resource_type": "tutorial",
+    "pricing_model": "free_learning_material",
+    "tags": [
+      "docker",
+      "containers",
+      "dockerfile",
+      "docker-compose",
+      "devops"
+    ]
+  },
+  "description": "Step-by-step Docker tutorial covering images, containers, Dockerfiles, volumes, networking, Docker Compose, common error messages and deployment to a cloud server, with real command output.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Docker tutorial chapters and command reference",
+        "value": null,
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The official About page says \"There is no sign-up and no paywall.\" It does not mention payment cards explicitly."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Unofficial learning resource, not affiliated with Docker, Inc."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://codingkit.com/docker/",
+    "signup": null,
+    "documentation": "https://codingkit.com/about/",
+    "pricing": null
+  },
+  "learning": {
+    "format": "tutorial",
+    "difficulty": "beginner",
+    "topics": [
+      "Docker",
+      "Docker Compose",
+      "Containers",
+      "DevOps"
+    ],
+    "language": "English"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "codingkit-about",
+        "url": "https://codingkit.com/about/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "id": "codingkit-docker",
+        "url": "https://codingkit.com/docker/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "codingkit-about",
+        "field_path": "classification.pricing_model",
+        "quote": "CodingKit is a free programming tutorial site.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "codingkit-about",
+        "field_path": "access.requirements.account_required",
+        "quote": "There is no sign-up and no paywall.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "codingkit-about",
+        "field_path": "access.free_limits[0]",
+        "quote": "There is no sign-up and no paywall.",
+        "confidence": "high",
+        "notes": "The page states no usage limit, so the value is null."
+      },
+      {
+        "source_id": "codingkit-docker",
+        "field_path": "description",
+        "quote": "This Docker tutorial starts with the basics and takes you all the way to writing your own Dockerfile, managing multiple services with Docker Compose, and deploying a website to a cloud host.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "codingkit-docker",
+        "field_path": "learning.difficulty",
+        "quote": "You don't need to know Linux or server administration first.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "codingkit-docker",
+        "field_path": "access.restrictions[0]",
+        "quote": "This tutorial is an unofficial learning resource and is not affiliated with Docker, Inc.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-24",
+    "notes": "Self-submission by the site maintainer for editorial review; quotes checked against the live pages on 2026-12-24. Payment cards are not mentioned on the site, so card_required stays unknown. Maintainer re-check 2026-12-24 (PR #148): every evidence quote verified verbatim against the cited official source(s) today (quotes verified in a rendered browser session; the site bot-walls plain fetchers); limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "evidence_type": "docs",
+    "featured": false,
+    "contributor": "imrubinshao"
+  }
+}

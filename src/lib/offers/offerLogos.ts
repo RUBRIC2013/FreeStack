@@ -1097,6 +1097,12 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'retool-free-internal-tools': '/logos/brand-retool.svg',
   'appsmith-open-source-internal-tools': '/logos/brand-appsmith.svg',
   'tooljet-open-source-internal-tools': '/logos/brand-tooljet.webp',
+  'repoready-repository-checklist': '/logos/repoready.svg',
+  'termexo-terminal-workbench': '/logos/termexo-terminal-workbench.svg',
+  'codingkit-docker-tutorial': '/logos/codingkit.svg',
+  'conductor-local-mcp': '/logos/conductor.svg',
+  'ax-engine-sglang-replay': '/logos/ax-engine-sglang.png',
+  'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
 };
 
 const PROVIDER_FALLBACKS: Array<[RegExp, string]> = [

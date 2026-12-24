@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "termexo-terminal-workbench",
+    "name": "Termexo",
+    "slug": "termexo-terminal-workbench",
+    "provider": "gemron",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "CLI & Terminal Tools",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "terminal",
+      "cli",
+      "ai-agents",
+      "open-source",
+      "os:windows",
+      "os:macos",
+      "os:linux"
+    ]
+  },
+  "description": "Termexo runs coding agents such as Claude Code and Codex in side-by-side terminals. See which agent needs input or approval, resume a previous session, or hand off a task to another agent.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Terminal tabs",
+        "value": "Unlimited",
+        "period": "ongoing"
+      },
+      {
+        "name": "Rows or columns",
+        "value": "1–6",
+        "period": "per terminal grid"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The user guide states “No Termexo account is required.” It does not specify a payment card requirement."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Bring your own agent CLI and model access. Termexo does not include a model subscription."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Windows, macOS or Linux."
+  },
+  "links": {
+    "official": "https://www.termexo.com/",
+    "signup": null,
+    "documentation": "https://www.termexo.com/guide.en.html",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "guide",
+        "url": "https://www.termexo.com/guide.en.html",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "readme",
+        "url": "https://github.com/gemron/Termexo/blob/main/README.md",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "license",
+        "url": "https://github.com/gemron/Termexo/blob/main/LICENSE",
+        "source_type": "official_terms",
+        "checked_at": "2026-12-23"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "license",
+        "field_path": "classification.pricing_model",
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.free_limits[0]",
+        "quote": "Unlimited tabs, explicit pane selection, configurable 1–6 row/column grids, pane/workspace maximize, and real PTYs",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "guide",
+        "field_path": "access.free_limits[1]",
+        "quote": "Choose 1 to 6 rows/columns or maximize a terminal.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "guide",
+        "field_path": "access.requirements.account_required",
+        "quote": "No Termexo account is required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "guide",
+        "field_path": "access.requirements.card_required",
+        "quote": "No Termexo account is required.",
+        "confidence": "high",
+        "notes": "The guide addresses accounts only. Payment card requirements are unknown."
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.restrictions[0]",
+        "quote": "Install and configure your chosen agent CLI and model access; Termexo does not include a model subscription.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "guide",
+        "field_path": "eligibility.conditions",
+        "quote": "Termexo is a Windows, macOS and Linux workbench for real terminals and coding Agents.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "license",
+        "field_path": "eligibility.student_access",
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "Let Claude Code implement a change while Codex reviews the diff beside it. Termexo gives each agent a terminal in your project.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "Waiting for input, waiting for approval, completed, and failed states are distinct.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "Search and resume supported native sessions; carry task context in a handoff package.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-24",
+    "notes": "Self-submission by the Termexo maintainer (issue #54). Awaiting FreeStack review. Maintainer re-check 2026-12-24 (PR #126): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "featured": false,
+    "contributor": "gemron",
+    "evidence_type": "github_repo"
+  }
+}

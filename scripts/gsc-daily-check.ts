@@ -102,6 +102,12 @@ const WATCHLIST_PATHS = [
   '/offer/1ndependence-supplier-csv-checker',
   '/offer/aniwaffle-free-tts-api',
   '/offer/tickwire-metatrader-sandbox-api',
+  '/offer/repoready-repository-checklist',
+  '/offer/termexo-terminal-workbench',
+  '/offer/codingkit-docker-tutorial',
+  '/offer/conductor-local-mcp',
+  '/offer/ax-engine-sglang-replay',
+  '/offer/pangolinfo-amazon-scraper-api',
 ] as const;
 
 interface LogEntry {

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "repoready-repository-checklist",
+    "name": "RepoReady",
+    "slug": "repoready-repository-checklist",
+    "provider": "Özgün Builds",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Git & Code Collaboration",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "git",
+      "github",
+      "markdown",
+      "open-source"
+    ]
+  },
+  "description": "Browser-based checklist for reviewing public GitHub repositories, comparing onboarding files, detecting cross-platform filename conflicts and exporting Markdown reports.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Saved primary scan summaries",
+        "value": 12,
+        "period": "per browser"
+      },
+      {
+        "name": "README text review size",
+        "value": "512,000 bytes",
+        "period": "per README"
+      },
+      {
+        "name": "GitHub REST API requests per live scan",
+        "value": 2,
+        "period": "per scan (up to)"
+      },
+      {
+        "name": "Unauthenticated GitHub REST API requests",
+        "value": 60,
+        "period": "per hour per IP address"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The official README documents account-free operation but does not explicitly state a payment card policy."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Symlinks and READMEs above 512,000 bytes are skipped.",
+      "Large truncated trees are rejected.",
+      "Live scans use GitHub’s shared unauthenticated REST API rate limit."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://ozgungul09.github.io/RepoReady/",
+    "documentation": "https://github.com/ozgungul09/RepoReady#readme",
+    "pricing": null,
+    "signup": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "readme",
+        "url": "https://github.com/ozgungul09/RepoReady#readme",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "data-and-limits",
+        "url": "https://github.com/ozgungul09/RepoReady#data-and-limits",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "license",
+        "url": "https://github.com/ozgungul09/RepoReady/blob/main/LICENSE",
+        "source_type": "official_terms",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "github-rest-rate-limit",
+        "url": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api#primary-rate-limit-for-unauthenticated-users",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-23"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "license",
+        "field_path": "classification.pricing_model",
+        "quote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "access.requirements.account_required",
+        "quote": "No account, token or installation required.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "data-and-limits",
+        "field_path": "access.free_limits[0]",
+        "quote": "The app stores your theme preference and the last 12 successful primary scan summaries in browser storage",
+        "confidence": "high"
+      },
+      {
+        "source_id": "data-and-limits",
+        "field_path": "access.free_limits[1]",
+        "quote": "Symlinks and READMEs above 512,000 bytes are skipped.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "data-and-limits",
+        "field_path": "access.free_limits[2]",
+        "quote": "Each live scan can consume two GitHub API requests.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "github-rest-rate-limit",
+        "field_path": "access.free_limits[3]",
+        "quote": "The primary rate limit for unauthenticated requests is 60 requests per hour.",
+        "confidence": "high",
+        "notes": "The quota is shared by the originating IP address."
+      },
+      {
+        "source_id": "github-rest-rate-limit",
+        "field_path": "access.free_limits[3]",
+        "quote": "Unauthenticated requests are associated with the originating IP address",
+        "confidence": "high"
+      },
+      {
+        "source_id": "data-and-limits",
+        "field_path": "access.restrictions[0]",
+        "quote": "Symlinks and READMEs above 512,000 bytes are skipped.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "data-and-limits",
+        "field_path": "access.restrictions[1]",
+        "quote": "Large truncated trees are rejected.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "github-rest-rate-limit",
+        "field_path": "access.restrictions[2]",
+        "quote": "The primary rate limit for unauthenticated requests is 60 requests per hour.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "data-and-limits",
+        "field_path": "access.restrictions[2]",
+        "quote": "If GitHub limits requests, wait and retry or use the sample.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "readme",
+        "field_path": "description",
+        "quote": "The sample works offline.",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-24",
+    "notes": "Maintainer self-submission for editorial review; evidence checked on 2026-12-23. Card policy not explicitly stated in the public README, so kept unknown. Maintainer re-check 2026-12-24 (PR #129): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "evidence_type": "github_repo",
+    "featured": false,
+    "contributor": "ozgungul09"
+  }
+}

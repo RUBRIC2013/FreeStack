@@ -279,7 +279,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'Start with the MCP servers developers actually finish setting up: provider-maintained implementations first, no credit card to run them, and every listing rechecked against its official source.',
     editorialIntro:
       'Picking an MCP server is mostly about maintenance and access rules, not feature lists. This guide ranks free MCP servers by whether the provider maintains them directly, whether running them needs a payment card or only the underlying service\u2019s own free tier, and how recently each listing was verified against official documentation. Start from the top of the list, check the auth and transport notes on each detail page, and prefer official implementations for tools that can touch your filesystem, credentials, or production data.',
-    apiQueryString: 'category=mcp&sort=relevance',
+    apiQueryString: 'category=mcp&status=verified&sort=relevance',
     parentCategory: 'mcp',
     accentColor: 'grass-green',
     keywords: [

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "ax-engine-sglang-replay",
+    "name": "AX Engine SGLang",
+    "slug": "ax-engine-sglang-replay",
+    "provider": "DEFAI",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Build Tools, Bundlers & Runtimes",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "open-source",
+      "os:linux",
+      "self-hosted",
+      "cuda",
+      "llm",
+      "inference",
+      "sglang"
+    ]
+  },
+  "description": "Launches self-hosted SGLang on supported NVIDIA CUDA GPUs and adds DFlash2 accepted-prefix state replay for compatible hybrid language models.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Self-hosted inference capacity",
+        "value": null,
+        "period": "per local deployment"
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "The official README documents a local installation and does not state an account or payment-card policy."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Requires Python 3.11 or 3.12 and a CUDA 13-compatible NVIDIA driver on Linux."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Apache-2.0 source available. Model and GPU requirements are documented in the official quickstart."
+  },
+  "links": {
+    "official": "https://github.com/defai-digital/ax-engine-sglang",
+    "documentation": "https://github.com/defai-digital/ax-engine-sglang/blob/v1.0.0/README.md",
+    "signup": null,
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "ax-release-source",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/v1.0.0/README.md",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "ax-license",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/v1.0.0/LICENSE",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "id": "ax-install-source",
+        "url": "https://github.com/defai-digital/ax-engine-sglang/blob/v1.0.0/ax-engine-sglang/README.md#install-and-run",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-23"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "ax-license",
+        "field_path": "access.free_limits[0].value",
+        "quote": "worldwide, non-exclusive, no-charge, royalty-free, irrevocable",
+        "confidence": "medium",
+        "notes": "The Apache 2.0 grant covers the source code. The project documents a local deployment without specifying a numerical inference quota."
+      },
+      {
+        "source_id": "ax-install-source",
+        "field_path": "access.restrictions[0]",
+        "quote": "Use Python 3.11 or 3.12 and a CUDA 13-compatible NVIDIA driver on Linux.",
+        "confidence": "high",
+        "notes": "The add-on installation guide states the host software requirements. The main README lists supported GPUs and example target and drafter models."
+      },
+      {
+        "source_id": "ax-release-source",
+        "field_path": "classification.pricing_model",
+        "quote": "Apache License, Version 2.0.",
+        "confidence": "high",
+        "notes": "The official README identifies Apache 2.0 as the project license."
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-24",
+    "notes": "New project-team submission. The official source is public. Paid hardware and model assets are outside the software listing. Maintainer re-check 2026-12-24 (PR #76): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-23",
+    "featured": false,
+    "contributor": "Pzalms",
+    "evidence_type": "github_repo"
+  }
+}

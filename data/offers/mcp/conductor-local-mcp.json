@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "offer-conductor-local-mcp",
+    "name": "Conductor",
+    "slug": "conductor-local-mcp",
+    "provider": "fainir",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "mcp",
+    "subcategory": "Developer Tools",
+    "resource_type": "mcp_server",
+    "pricing_model": "open_source",
+    "tags": [
+      "mcp",
+      "developer-tools",
+      "lang:typescript",
+      "scope:local",
+      "os:macos",
+      "os:linux"
+    ]
+  },
+  "description": "Open-source MCP server with a local slug tool. The terminal quick start turns sample text into a URL slug and returns a separate verification verdict.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Local slugify tool",
+        "value": null,
+        "period": null
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "Payment card requirements are undocumented for the local terminal example."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": []
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "The terminal example uses macOS or Linux with Git and Node.js 20.11 or newer."
+  },
+  "links": {
+    "official": "https://github.com/fainir/conductor",
+    "signup": null,
+    "documentation": "https://github.com/fainir/conductor#verify-a-slug-from-your-terminal",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "conductor-quick-start",
+        "url": "https://github.com/fainir/conductor#verify-a-slug-from-your-terminal",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-22"
+      },
+      {
+        "id": "conductor-license",
+        "url": "https://github.com/fainir/conductor/blob/main/LICENSE",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-22"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "conductor-quick-start",
+        "field_path": "access.free_limits[0].value",
+        "quote": "This tool runs locally without a model call.",
+        "confidence": "high",
+        "notes": "The README leaves the local tool's numeric quota unspecified."
+      },
+      {
+        "source_id": "conductor-quick-start",
+        "field_path": "eligibility.conditions",
+        "quote": "Use a macOS or Linux terminal with Git and Node.js 20.11 or newer.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "conductor-license",
+        "field_path": "classification.pricing_model",
+        "quote": "MIT License",
+        "confidence": "high"
+      },
+      {
+        "source_id": "conductor-license",
+        "field_path": "access.validity.type",
+        "quote": "Permission is hereby granted, free of charge",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-24",
+    "notes": "Self-submitted by the Conductor maintainer. The evidence covers the documented local slugify example. Maintainer re-check 2026-12-24 (PR #111): every evidence quote verified verbatim against the cited official source(s) today; limits, card rule, and restrictions confirmed as recorded."
+  },
+  "metadata": {
+    "created_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "evidence_type": "github_repo",
+    "contributor": "fainir"
+  }
+}

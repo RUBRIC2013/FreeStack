@@ -308,6 +308,24 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
     assert.equal(result.total, matched.length, 'Expected API query count to match matchesOffer 1:1');
   });
 
+  it('keeps the Best Free MCP collection verified in both SSR and API results', () => {
+    const collection = SEO_COLLECTIONS.find((c) => c.slug === 'best-free-mcp-servers');
+    assert.ok(collection);
+    const searchParams = new URLSearchParams(collection.apiQueryString);
+    assert.equal(searchParams.get('status'), 'verified');
+    const parsed = parseOffersQuery(Object.fromEntries(searchParams));
+    assert.ok(parsed.ok);
+    const index = new OfferCatalogIndex(ALL_OFFERS, CATEGORIES);
+    const expectedSlugs = ALL_OFFERS.filter(collection.matchesOffer).map((offer) => offer.identity.slug).sort();
+    const actualSlugs: string[] = [];
+    for (let offset = 0; offset < expectedSlugs.length; offset += 100) {
+      const result = index.query({ ...parsed.options, limit: 100, offset });
+      assert.equal(result.total, expectedSlugs.length);
+      actualSlugs.push(...result.items.map((offer) => offer.identity.slug));
+    }
+    assert.deepEqual(actualSlugs.sort(), expectedSlugs);
+  });
+
   it('keeps QUALITY_TIER_NOINDEX OFF by default and only marks tier3_thin when explicitly enabled', () => {
     assert.equal(isQualityTierNoindexEnabled(undefined), false);
     assert.equal(isQualityTierNoindexEnabled('false'), false);

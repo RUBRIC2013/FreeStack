@@ -109,11 +109,11 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 141 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 144 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 141, `Expected 141 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 144, `Expected 144 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
@@ -475,15 +475,15 @@ test('Student Benefits category contains 107 verified offers across 10 subcatego
   );
 });
 
-test('Learning & Study Materials category contains 119 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Learning & Study Materials category contains 120 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const learningOffers = offers.filter((o) => o.classification.category === 'learning');
 
   assert.equal(
     learningOffers.length,
-    119,
-    `Expected 119 verified Learning & Study Materials offers, found ${learningOffers.length}`
+    120,
+    `Expected 120 verified Learning & Study Materials offers, found ${learningOffers.length}`
   );
 
   const subcategories = new Set<string>();
@@ -535,7 +535,7 @@ test('Learning & Study Materials category contains 119 verified offers across 10
 
   assert.equal(
     defaultSorted[defaultSorted.length - 1].identity.slug,
-    'seeing-theory-brown-probability',
-    'Least popular Learning & Study Materials offer in the curated 119-item popularity sequence must appear at the bottom (#119)'
+    'codingkit-docker-tutorial',
+    'Least popular Learning & Study Materials offer in the curated 120-item popularity sequence must appear at the bottom (#120)'
   );
 });
