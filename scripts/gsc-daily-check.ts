@@ -110,6 +110,7 @@ const WATCHLIST_PATHS = [
   '/offer/pangolinfo-amazon-scraper-api',
   '/offer/supaseo-mcp',
   '/offer/csv-import-guard',
+  '/offer/feweroc-opencode-token-plugin',
 ] as const;
 
 interface LogEntry {

@@ -777,6 +777,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'termexo-terminal-workbench',
     'ax-engine-sglang-replay',
     'csv-import-guard',
+    'feweroc-opencode-token-plugin',
   ],
 
   'security-networking': [

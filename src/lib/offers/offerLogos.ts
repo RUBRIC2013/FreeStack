@@ -4,6 +4,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   // AI Models & Specific Model Logos
   'nvidia-nim-free-api-catalog': '/logos/brand-nvidia.svg',
   'opencode-zen-free-coding-gateway': '/logos/brand-opencode.svg',
+  'feweroc-opencode-token-plugin': '/logos/brand-feweroc.png',
   'kilo-ai-opencode-zen-llm7-gateways': '/logos/brand-kilo.svg',
   'openrouter-free-models-gateway': '/logos/brand-openrouter.svg',
   'google-ai-studio-gemini-free': '/logos/brand-aistudio.svg',

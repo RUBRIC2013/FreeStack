@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "feweroc-opencode-token-plugin",
+    "name": "FewerOC",
+    "slug": "feweroc-opencode-token-plugin",
+    "provider": "Daniel Strandt (FewerOC)",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "CLI & Terminal Tools",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "opencode",
+      "opencode-plugin",
+      "token-optimization",
+      "context-compression",
+      "ai-coding-agent"
+    ]
+  },
+  "description": "Free, zero-configuration OpenCode V2 token-economy plugin that trims redundant old tool results before each model request and keeps digest-verified recovery handles for handle-bearing omissions. Free proprietary freeware (not open source); install with opencode plugin add feweroc.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Usage purposes",
+        "value": "Personal, professional, educational, and commercial use without payment",
+        "period": "ongoing"
+      },
+      {
+        "name": "Installations",
+        "value": "Any number of machines you own, control, or that your organization's personnel use for internal business",
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "No registration, account, activation, payment, telemetry, or online acceptance is required."
+    },
+    "commercial_use": "allowed",
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Requires OpenCode v2.5 or newer; directly validated on OpenCode v2.5.1 (Windows 11, desktop/CLI).",
+      "Proprietary freeware, not open source; redistribution via package registries, marketplaces, mirrors, or bundled downloads is restricted without written permission."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Requires OpenCode v2.5 or newer (directly validated on OpenCode v2.5.1, Windows 11, desktop/CLI)."
+  },
+  "links": {
+    "official": "https://github.com/RUBRIC2013/FewerOC",
+    "documentation": "https://github.com/RUBRIC2013/FewerOC/blob/8f4c5c3475c13aea114cde9693c9fb20ef368f1d/README.md",
+    "pricing": null,
+    "signup": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "readme",
+        "url": "https://github.com/RUBRIC2013/FewerOC/blob/8f4c5c3475c13aea114cde9693c9fb20ef368f1d/README.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "id": "license",
+        "url": "https://github.com/RUBRIC2013/FewerOC/blob/8f4c5c3475c13aea114cde9693c9fb20ef368f1d/LICENSE.txt",
+        "source_type": "official_terms",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "id": "install",
+        "url": "https://github.com/RUBRIC2013/FewerOC/blob/8f4c5c3475c13aea114cde9693c9fb20ef368f1d/INSTALL.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "license",
+        "field_path": "classification.pricing_model",
+        "quote": "FewerOC Proprietary Freeware — Free for personal and commercial use.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "access.commercial_use",
+        "quote": "install and use the Software, without payment, for personal, professional, educational, and commercial purposes;",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "access.free_limits[0]",
+        "quote": "install and use the Software, without payment, for personal, professional, educational, and commercial purposes;",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "access.free_limits[1]",
+        "quote": "install the Software on any number of machines that You own or control, or that are used by Your organization's personnel for its internal business;",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "access.requirements.account_required",
+        "quote": "No registration, account, activation, payment, telemetry, or online acceptance is required.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "access.requirements.card_required",
+        "quote": "No registration, account, activation, payment, telemetry, or online acceptance is required.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "eligibility.student_access",
+        "quote": "install and use the Software, without payment, for personal, professional, educational, and commercial purposes;",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "eligibility.regions",
+        "quote": "Subject to the terms below, the copyright holder grants You a worldwide, royalty-free, non-exclusive, non-transferable license to:",
+        "confidence": "high"
+      },
+      {
+        "source_id": "install",
+        "field_path": "eligibility.conditions",
+        "quote": "OpenCode v2.5 or newer. **Directly validated on v2.5.1 (Windows 11, desktop/CLI).** Other v2.5+ builds and operating systems are expected to work but are not directly validated.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "install",
+        "field_path": "access.restrictions[0]",
+        "quote": "OpenCode v2.5 or newer. **Directly validated on v2.5.1 (Windows 11, desktop/CLI).** Other v2.5+ builds and operating systems are expected to work but are not directly validated.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "license",
+        "field_path": "access.restrictions[1]",
+        "quote": "redistribute, publish, sublicense, or otherwise make the Software available to third parties outside Your organization, including via package registries, marketplaces, mirrors, or bundled downloads;",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted 2026-12-24 by RUBRIC2013 on behalf of FewerOC author Daniel Strandt (we work together); AI assistance disclosed. Every quote was checked against the pinned GitHub commit on 2026-12-24. New entries start as needs_review."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "featured": false,
+    "contributor": "RUBRIC2013",
+    "evidence_type": "docs"
+  }
+}
