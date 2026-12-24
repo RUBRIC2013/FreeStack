@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "csv-import-guard",
+    "name": "CSV Import Guard",
+    "slug": "csv-import-guard",
+    "provider": "Da Yu",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Testing & QA Frameworks",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "csv",
+      "testing",
+      "data-validation",
+      "browser"
+    ]
+  },
+  "description": "Compare a source CSV and an imported export by a stable unique key. Review added, missing and changed records in the browser.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "CSV inputs",
+        "value": "2 files",
+        "period": "per comparison"
+      },
+      {
+        "name": "CSV file size",
+        "value": "20 MB",
+        "period": "per file"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The official page does not state a card requirement for the free comparison."
+    },
+    "commercial_use": "unknown",
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Use compatible column names and unique keys.",
+      "Does not convert schemas or validate platform-specific import rules.",
+      "Optional scoped review is separate from the free comparison."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://sites.google.com/view/csv-import-guard-dayu",
+    "signup": null,
+    "documentation": "https://sites.google.com/view/csv-import-guard-dayu",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-csv-import-guard-site",
+        "url": "https://sites.google.com/view/csv-import-guard-dayu",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "id": "src-csv-import-guard-readme",
+        "url": "https://drive.google.com/file/d/1LDlANj_nFqpmB8wJ0RwEac7q1cxEbgaS/view",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-csv-import-guard-site",
+        "field_path": "description",
+        "quote": "Compare a source snapshot with the file or export produced after an import. Choose a stable unique record key to find added, missing and changed records.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-csv-import-guard-site",
+        "field_path": "classification.pricing_model",
+        "quote": "Free browser-local CSV comparison",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-csv-import-guard-site",
+        "field_path": "access.restrictions",
+        "quote": "Use compatible column names and unique keys. This tool does not convert schemas or validate platform-specific import rules.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-csv-import-guard-site",
+        "field_path": "access.restrictions",
+        "quote": "Need a paid, scoped import review?",
+        "confidence": "high",
+        "notes": "Optional review is separate from the free comparison."
+      },
+      {
+        "source_id": "src-csv-import-guard-readme",
+        "field_path": "access.free_limits",
+        "quote": "Files are read in memory in the current tab, with a 20 MB per-file limit.",
+        "confidence": "high",
+        "notes": "Verbatim from README.md in the official offline ZIP linked as Free offline ZIP on the official page."
+      },
+      {
+        "source_id": "src-csv-import-guard-readme",
+        "field_path": "access.free_limits",
+        "quote": "A local, exact-string comparison of two CSV exports for import acceptance checks.",
+        "confidence": "high",
+        "notes": "Verbatim from README.md in the official offline ZIP."
+      },
+      {
+        "source_id": "src-csv-import-guard-readme",
+        "field_path": "access.requirements.account_required",
+        "quote": "No installation or account is required.",
+        "confidence": "high",
+        "notes": "Verbatim from README.md in the official offline ZIP."
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-24",
+    "notes": "Self-submission by the tool maintainer. Checked the public page and its linked offline ZIP README on 2026-12-24. The 20 MB limit and two-input wording are in the ZIP README. Commercial-use and card requirements are unspecified. Maintainer re-check 2026-12-24 (PR #149): all 7 evidence quotes verified verbatim — 4 on the official Google Sites page and 3 in the linked offline ZIP README (downloaded and read today, incl. the 20 MB per-file limit); limits, account rule, and restrictions confirmed as recorded, card remains unknown."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "featured": false,
+    "contributor": null,
+    "evidence_type": "docs"
+  }
+}

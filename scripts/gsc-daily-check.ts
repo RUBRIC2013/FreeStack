@@ -109,6 +109,7 @@ const WATCHLIST_PATHS = [
   '/offer/ax-engine-sglang-replay',
   '/offer/pangolinfo-amazon-scraper-api',
   '/offer/supaseo-mcp',
+  '/offer/csv-import-guard',
 ] as const;
 
 interface LogEntry {
