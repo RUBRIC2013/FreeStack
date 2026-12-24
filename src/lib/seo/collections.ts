@@ -83,9 +83,9 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     slug: 'no-api-key-apis',
     name: 'Free Public APIs With No API Key',
     shortLabel: 'No-API-Key APIs',
-    title: 'Free Public APIs With No API Key Required | FreeStack',
+    title: 'Free Public APIs With No API Key or Signup | FreeStack',
     description:
-      'Browse 1,150+ free public REST and JSON APIs that work with no API key or signup. Ideal for frontend demos, hackathons, and rapid prototypes.',
+      'Browse 1,150+ free public REST & JSON APIs that need no API key, signup, or account — ideal for frontend demos, prototypes, and hackathons.',
     heroEyebrow: 'Instant REST & JSON',
     heroHeading: 'Free Public APIs With No API Key Required',
     heroSummary:

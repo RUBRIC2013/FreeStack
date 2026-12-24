@@ -725,7 +725,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
     targetName: 'OpenAI API',
     title: 'Free OpenAI API Alternatives (No Card) | FreeStack',
     description:
-      'Build AI apps with free OpenAI-compatible LLM APIs: Gemini API, Groq, Cerebras, OpenRouter, NVIDIA NIM, and SambaNova with cited quotas.',
+      'Build AI apps with free OpenAI-compatible LLM APIs: Gemini API, Groq, Cerebras, OpenRouter, NVIDIA NIM, and SambaNova. No credit card needed.',
     heading: 'Free OpenAI API Alternatives',
     summary:
       'Production-capable free LLM inference tiers—many OpenAI-SDK compatible—so you can prototype agents, RAG, and chat apps for $0.',

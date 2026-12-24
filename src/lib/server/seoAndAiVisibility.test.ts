@@ -951,13 +951,18 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
       await new Promise<void>((resolve) => server.close(() => resolve()));
     });
 
-    it('allows all 15 AI bots in /robots.txt without Disallow restrictions and serves /llms.txt', async () => {
+    it('allows all AI bots full content access in /robots.txt (utility paths disallowed) and serves /llms.txt', async () => {
       const res = await fetch(`${baseUrl}/robots.txt`, {
         headers: { 'X-Forwarded-Host': 'thefreestack.com' },
       });
       assert.equal(res.status, 200);
       const txt = await res.text();
-      assert.ok(!/^Disallow:/m.test(txt), 'robots.txt should not have Disallow lines restricting AI bots');
+      const disallows = [...txt.matchAll(/^Disallow: (.+)$/gm)].map((m) => m[1]);
+      assert.ok(
+        disallows.length > 0 &&
+          disallows.every((d) => ['/search', '/saved', '/api/'].includes(d)),
+        `robots.txt may only disallow utility paths (/search, /saved, /api/), got: ${[...new Set(disallows)].join(', ')}`,
+      );
       for (const bot of [
         'OAI-SearchBot',
         'PerplexityBot',

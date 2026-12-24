@@ -174,9 +174,9 @@ export const STATIC_ROUTES: Record<
       'Curated free computer science courses, interactive tutorials, technical books, interview practice, and developer roadmaps with zero paywalls.',
   },
   '/students': {
-    title: 'Free Student Dev Packs & Cloud Credits | FreeStack',
+    title: 'Free Student Developer Packs & Cloud Credits | FreeStack',
     description:
-      'Verified free cloud credits, pro IDEs, domains, and AI tools for students, clearly labeled by Student ID, .edu email, and open eligibility.',
+      'GitHub Student Pack, Azure credits, pro IDEs & AI tools for students — labeled Free Plan vs Student Credits, by ID/.edu need.',
   },
   '/changelog': {
     title: 'FreeStack Changelog — Recently Verified Free Tiers',

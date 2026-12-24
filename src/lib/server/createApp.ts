@@ -673,14 +673,20 @@ export function createApp(options: CreateAppOptions) {
       // training opt-out signal for maximum parser conservatism.
       // Cloudflare managed robots.txt is intentionally NOT used: its prepended
       // blocks can add Disallow groups contradicting these explicit Allows.
+      // Utility surfaces stay out of crawl budgets (added 2026-12-24): search,
+      // saved collections, and the JSON API are tools, not indexable content —
+      // every public content page remains fully allowed for every bot group.
+      const utilityDisallows = ['Disallow: /search', 'Disallow: /saved', 'Disallow: /api/'];
       const botBlocks = aiBots.flatMap((bot) => [
         `User-agent: ${bot}`,
         'Allow: /',
+        ...utilityDisallows,
         '',
       ]);
       txt = [
         'User-agent: *',
         'Allow: /',
+        ...utilityDisallows,
         '',
         ...botBlocks,
         `Sitemap: ${origin}/sitemap.xml`,
