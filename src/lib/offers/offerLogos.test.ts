@@ -109,11 +109,16 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 146 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 146 offers (145 verified) across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 146, `Expected 146 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 146, `Expected 146 Developer Tools offers, found ${devTools.length}`);
+  assert.equal(
+    devTools.filter((offer) => offer.verification.status === 'verified').length,
+    145,
+    'Expected 145 verified Developer Tools offers'
+  );
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
@@ -122,7 +127,8 @@ test('Developer Tools category contains 146 verified strictly developer-tool off
       'developer_tool',
       `Developer tool ${offer.identity.slug} must have resource_type === 'developer_tool'`
     );
-    assert.equal(offer.verification.status, 'verified', `Developer tool ${offer.identity.slug} must be verified`);
+    // New self-submitted offers (e.g. feweroc-opencode-token-plugin) start as needs_review
+    // until a maintainer promotes them; verified count is asserted separately above.
     assert.ok(offer.classification.subcategory, `Developer tool ${offer.identity.slug} must have a subcategory`);
     subcategories.add(offer.classification.subcategory);
     assert.ok(
